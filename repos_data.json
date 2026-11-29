@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2626
+      "stars": 2625
     },
     {
       "name": "STAR",
@@ -232,7 +232,7 @@
       "repo": "spacexr",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 497
+      "stars": 498
     },
     {
       "name": "CellPhoneDB",
@@ -1045,15 +1045,6 @@
       "stars": 105
     },
     {
-      "name": "ICGS",
-      "url": "https://github.com/nsalomonis/altanalyze",
-      "owner": "nsalomonis",
-      "repo": "altanalyze",
-      "category": "RNA-seq",
-      "description": "Iterative Clustering and Guide-gene Selection (Olsson et al. Nature 2016). Identify discrete, transitional and mixed-lineage states from diverse single-cell transcriptomics platforms. Integrated FASTQ pseudoalignment /quantification (Kallisto), differential expression, cell-type prediction and optional cell cycle exclusion analyses. Specialized methods for processing BAM and 10X Genomics spares matrix files. Associated single-cell splicing PSI methods (MultIPath-PSI). Apart of the AltAnalyze toolkit along with accompanying visualization methods (e.g., heatmap, t-SNE, SashimiPlots, network graphs). Easy-to-use graphical user and commandline interfaces.",
-      "stars": 104
-    },
-    {
       "name": "HoneyBADGER",
       "url": "https://github.com/JEFworks/HoneyBADGER",
       "owner": "JEFworks",
@@ -1061,6 +1052,15 @@
       "category": "Copy number analysis",
       "description": "HoneyBADGER identifies and infers the presence of CNV and LOH events in single cells and reconstructs subclonal architecture using allele and expression information from single-cell RNA-sequencing data.",
       "stars": 104
+    },
+    {
+      "name": "ICGS",
+      "url": "https://github.com/nsalomonis/altanalyze",
+      "owner": "nsalomonis",
+      "repo": "altanalyze",
+      "category": "RNA-seq",
+      "description": "Iterative Clustering and Guide-gene Selection (Olsson et al. Nature 2016). Identify discrete, transitional and mixed-lineage states from diverse single-cell transcriptomics platforms. Integrated FASTQ pseudoalignment /quantification (Kallisto), differential expression, cell-type prediction and optional cell cycle exclusion analyses. Specialized methods for processing BAM and 10X Genomics spares matrix files. Associated single-cell splicing PSI methods (MultIPath-PSI). Apart of the AltAnalyze toolkit along with accompanying visualization methods (e.g., heatmap, t-SNE, SashimiPlots, network graphs). Easy-to-use graphical user and commandline interfaces.",
+      "stars": 103
     },
     {
       "name": "bustools",
@@ -2647,6 +2647,15 @@
       "stars": 5
     },
     {
+      "name": "OpenOmicsBench",
+      "url": "https://github.com/vxxqv/openomicsbench",
+      "owner": "vxxqv",
+      "repo": "openomicsbench",
+      "category": "Other applications",
+      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
+      "stars": 5
+    },
+    {
       "name": "SCIFIL",
       "url": "https://github.com/compbel/SCIFIL",
       "owner": "compbel",
@@ -2734,15 +2743,6 @@
       "repo": "G2S3",
       "category": "Feature (Gene) imputation",
       "description": "[G2S3: a Sparse and Smooth Signal of Gene Graph-based imputation method for scRNA-seq data](https://www.biorxiv.org/content/10.1101/2020.04.01.020586v1.full.pdf)",
-      "stars": 3
-    },
-    {
-      "name": "OpenOmicsBench",
-      "url": "https://github.com/vxxqv/openomicsbench",
-      "owner": "vxxqv",
-      "repo": "openomicsbench",
-      "category": "Other applications",
-      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
       "stars": 3
     },
     {
@@ -2908,5 +2908,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-11-28 07:05:09 UTC"
+  "updated": "2026-11-29 06:36:26 UTC"
 }
