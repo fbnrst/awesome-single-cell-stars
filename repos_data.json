@@ -7,7 +7,7 @@
       "repo": "seurat",
       "category": "RNA-seq",
       "description": "It contains easy-to-use implementations of commonly used analytical techniques, including the identification of highly variable genes, dimensionality reduction (PCA, ICA, t-SNE), standard unsupervised clustering algorithms (density clustering, hierarchical clustering, k-means), and the discovery of differentially expressed genes and markers.",
-      "stars": 2821
+      "stars": 2822
     },
     {
       "name": "Scanpy",
@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2625
+      "stars": 2626
     },
     {
       "name": "STAR",
@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1679
+      "stars": 1680
     },
     {
       "name": "gget",
@@ -565,7 +565,7 @@
       "repo": "SPOTlight",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 217
+      "stars": 218
     },
     {
       "name": "dittoSeq",
@@ -637,7 +637,7 @@
       "repo": "scrublet",
       "category": "Doublet Identification",
       "description": "Computational identification of cell doublets in single-cell transcriptomic data. [BioRxiv](https://www.biorxiv.org/content/early/2018/07/09/357368)",
-      "stars": 186
+      "stars": 187
     },
     {
       "name": "SCDE",
@@ -2620,6 +2620,15 @@
       "stars": 6
     },
     {
+      "name": "OpenOmicsBench",
+      "url": "https://github.com/vxxqv/openomicsbench",
+      "owner": "vxxqv",
+      "repo": "openomicsbench",
+      "category": "Other applications",
+      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
+      "stars": 6
+    },
+    {
       "name": "TorchGW",
       "url": "https://github.com/chansigit/torchgw",
       "owner": "chansigit",
@@ -2644,15 +2653,6 @@
       "repo": "SEPA",
       "category": "Marker and differential gene expression identification",
       "description": "SEPA provides convenient functions for users to assign genes into different gene expression patterns such as constant, monotone increasing and increasing then decreasing. SEPA then performs GO enrichment analysis to analysis the functional roles of genes with same or similar patterns.",
-      "stars": 5
-    },
-    {
-      "name": "OpenOmicsBench",
-      "url": "https://github.com/vxxqv/openomicsbench",
-      "owner": "vxxqv",
-      "repo": "openomicsbench",
-      "category": "Other applications",
-      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
       "stars": 5
     },
     {
@@ -2908,5 +2908,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-11-29 06:36:26 UTC"
+  "updated": "2026-11-30 07:17:06 UTC"
 }
