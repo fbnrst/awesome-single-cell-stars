@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2626
+      "stars": 2629
     },
     {
       "name": "STAR",
@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2293
+      "stars": 2294
     },
     {
       "name": "scVI",
@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1680
+      "stars": 1681
     },
     {
       "name": "gget",
@@ -124,7 +124,7 @@
       "repo": "GSEApy",
       "category": "RNA-seq",
       "description": "GSEApy: Gene Set Enrichment Analysis in Python. GSEApy is a Python/Rust implementation for GSEA and wrapper for Enrichr. GSEApy can be used for RNA-seq, ChIP-seq, Microarray data. It can be used for convenient GO enrichment and to produce publication quality figures in python.",
-      "stars": 722
+      "stars": 723
     },
     {
       "name": "NicheNet",
@@ -232,7 +232,7 @@
       "repo": "spacexr",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 498
+      "stars": 499
     },
     {
       "name": "CellPhoneDB",
@@ -295,7 +295,7 @@
       "repo": "rapids_singlecell",
       "category": "RNA-seq",
       "description": "A GPU-accelerated tool leveraging RAPIDS for scRNA analysis. Seamless scverse compatibility for efficient single-cell data processing and analysis. Replcates features from Scanpy, while also incorporating select functionalities from Squidpy and Decoupler.",
-      "stars": 412
+      "stars": 413
     },
     {
       "name": "Giotto Suite",
@@ -304,7 +304,7 @@
       "repo": "Giotto",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 399
+      "stars": 400
     },
     {
       "name": "MAGIC",
@@ -331,7 +331,7 @@
       "repo": "Tangram",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 378
+      "stars": 379
     },
     {
       "name": "TRUST4",
@@ -601,7 +601,7 @@
       "repo": "infercnvpy",
       "category": "Copy number analysis",
       "description": "A Python/Scanpy re-implementation of `inferCNV`. Significantly faster than the R version.",
-      "stars": 204
+      "stars": 207
     },
     {
       "name": "kb-python",
@@ -619,7 +619,7 @@
       "repo": "BayesSpace",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 193
+      "stars": 194
     },
     {
       "name": "SpatialDe",
@@ -748,6 +748,15 @@
       "stars": 150
     },
     {
+      "name": "CyteType",
+      "url": "https://github.com/NygenAnalytics/CyteType",
+      "owner": "NygenAnalytics",
+      "repo": "CyteType",
+      "category": "Cell type identification and classification",
+      "description": "CyteType is a Python package for deep chracterization of cell clusters from single-cell RNA-seq data. This package interfaces with Anndata objects to call CyteType API.",
+      "stars": 144
+    },
+    {
       "name": "singleCellNet",
       "url": "https://github.com/pcahan1/singleCellNet/",
       "owner": "pcahan1",
@@ -755,15 +764,6 @@
       "category": "Cell type identification and classification",
       "description": "A near-universal step in the analysis of single cell RNA-Seq data is to hypothesize the identity of each cell. Often, this is achieved by finding cells that express combinations of marker genes that had previously been implicated as being cell-type specific, an approach that is not quantitative and does not explicitly take advantage of other single cell RNA-Seq studies. SingleCellNet, which addresses these issues and enables the classification of query single cell RNA-Seq data in comparison to reference single cell RNA-Seq data. [bioRxiv](https://www.biorxiv.org/content/early/2018/12/31/508085)",
       "stars": 143
-    },
-    {
-      "name": "CyteType",
-      "url": "https://github.com/NygenAnalytics/CyteType",
-      "owner": "NygenAnalytics",
-      "repo": "CyteType",
-      "category": "Cell type identification and classification",
-      "description": "CyteType is a Python package for deep chracterization of cell clusters from single-cell RNA-seq data. This package interfaces with Anndata objects to call CyteType API.",
-      "stars": 142
     },
     {
       "name": "demuxlet",
@@ -997,7 +997,7 @@
       "repo": "DeepSpot",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 108
+      "stars": 109
     },
     {
       "name": "SWNE",
@@ -1252,6 +1252,15 @@
       "stars": 72
     },
     {
+      "name": "scE2G",
+      "url": "https://github.com/EngreitzLab/scE2G",
+      "owner": "EngreitzLab",
+      "repo": "scE2G",
+      "category": "Epigenomics",
+      "description": "Family of models to predict enhancer-gene regulation based on single-cell data. These models use features derived from either single-cell ATAC-seq or multiomicRNA and ATAC-seq data in supervised classifiers trained on a new harmonized CRISPR perturbation dataset including over 13,000 examples.",
+      "stars": 71
+    },
+    {
       "name": "CellCNN",
       "url": "https://github.com/eiriniar/CellCnn",
       "owner": "eiriniar",
@@ -1270,15 +1279,6 @@
       "stars": 70
     },
     {
-      "name": "scE2G",
-      "url": "https://github.com/EngreitzLab/scE2G",
-      "owner": "EngreitzLab",
-      "repo": "scE2G",
-      "category": "Epigenomics",
-      "description": "Family of models to predict enhancer-gene regulation based on single-cell data. These models use features derived from either single-cell ATAC-seq or multiomicRNA and ATAC-seq data in supervised classifiers trained on a new harmonized CRISPR perturbation dataset including over 13,000 examples.",
-      "stars": 70
-    },
-    {
       "name": "scDataviz",
       "url": "https://github.com/kevinblighe/scDataviz",
       "owner": "kevinblighe",
@@ -1288,21 +1288,21 @@
       "stars": 68
     },
     {
-      "name": "outrigger",
-      "url": "https://github.com/YeoLab/outrigger",
-      "owner": "YeoLab",
-      "repo": "outrigger",
-      "category": "RNA-seq",
-      "description": "Outrigger is a program to calculate alternative splicing scores of RNA-Seq data based on junction reads and a _de novo_, custom annotation created with a graph database, especially made for single-cell analyses.",
-      "stars": 67
-    },
-    {
       "name": "DeepSpot-M",
       "url": "https://github.com/ratschlab/DeepSpotM",
       "owner": "ratschlab",
       "repo": "DeepSpotM",
       "category": "Spatial transcriptomics",
       "description": "",
+      "stars": 68
+    },
+    {
+      "name": "outrigger",
+      "url": "https://github.com/YeoLab/outrigger",
+      "owner": "YeoLab",
+      "repo": "outrigger",
+      "category": "RNA-seq",
+      "description": "Outrigger is a program to calculate alternative splicing scores of RNA-Seq data based on junction reads and a _de novo_, custom annotation created with a graph database, especially made for single-cell analyses.",
       "stars": 67
     },
     {
@@ -2908,5 +2908,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-11-30 07:17:06 UTC"
+  "updated": "2026-12-01 15:13:06 UTC"
 }
