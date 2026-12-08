@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2633
+      "stars": 2634
     },
     {
       "name": "STAR",
@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2297
+      "stars": 2299
     },
     {
       "name": "scVI",
@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1685
+      "stars": 1689
     },
     {
       "name": "gget",
@@ -115,7 +115,7 @@
       "repo": "kallisto",
       "category": "RNA-seq",
       "description": "kallisto is a program for quantifying abundances of transcripts or genes from bulk or single-cell RNA-Seq data, or more generally of target sequences using high-throughput sequencing reads. It is based on pseudoalignment for rapidly determining the compatibility of reads with targets, without the need for alignment.",
-      "stars": 778
+      "stars": 777
     },
     {
       "name": "GSEApy",
@@ -124,7 +124,7 @@
       "repo": "GSEApy",
       "category": "RNA-seq",
       "description": "GSEApy: Gene Set Enrichment Analysis in Python. GSEApy is a Python/Rust implementation for GSEA and wrapper for Enrichr. GSEApy can be used for RNA-seq, ChIP-seq, Microarray data. It can be used for convenient GO enrichment and to produce publication quality figures in python.",
-      "stars": 723
+      "stars": 724
     },
     {
       "name": "NicheNet",
@@ -151,7 +151,7 @@
       "repo": "SCP",
       "category": "RNA-seq",
       "description": "SCP(Single Cell Pipeline) is an R package that provides a comprehensive set of tools for single cell data processing and downstream analysis.",
-      "stars": 688
+      "stars": 687
     },
     {
       "name": "mLLMCelltype",
@@ -178,7 +178,7 @@
       "repo": "ffq",
       "category": "Other applications",
       "description": "Fetch run and metadata information for single-cell genomics datasets.",
-      "stars": 608
+      "stars": 607
     },
     {
       "name": "DoubletFinder",
@@ -205,7 +205,7 @@
       "repo": "scvelo",
       "category": "Pseudotime and trajectory inference",
       "description": "scVelo is a scalable toolkit for RNA velocity analysis in single cells. It generalizes the concept of RNA velocity by relaxing previously made assumptions with a dynamical model. It allows to identify putative driver genes, infer a latent time, estimate reaction rates of transcription, splicing and degradation, and detect competing kinetics.",
-      "stars": 516
+      "stars": 517
     },
     {
       "name": "dynamo",
@@ -232,7 +232,7 @@
       "repo": "spacexr",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 498
+      "stars": 497
     },
     {
       "name": "CellPhoneDB",
@@ -286,7 +286,7 @@
       "repo": "scFoundation",
       "category": "Single cell large model",
       "description": "",
-      "stars": 434
+      "stars": 435
     },
     {
       "name": "RAPIDS-singlecell",
@@ -295,7 +295,7 @@
       "repo": "rapids_singlecell",
       "category": "RNA-seq",
       "description": "A GPU-accelerated tool leveraging RAPIDS for scRNA analysis. Seamless scverse compatibility for efficient single-cell data processing and analysis. Replcates features from Scanpy, while also incorporating select functionalities from Squidpy and Decoupler.",
-      "stars": 413
+      "stars": 414
     },
     {
       "name": "Giotto Suite",
@@ -304,7 +304,7 @@
       "repo": "Giotto",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 401
+      "stars": 400
     },
     {
       "name": "MAGIC",
@@ -412,7 +412,7 @@
       "repo": "BPCells",
       "category": "Other applications",
       "description": "A package for high performance single cell analysis of RNA-seq and ATAC-seq datasets. BPCells provides disk-backed streaming calculations that reduce memory requirements for normalization and PCA of large scRNA-seq datasets by nearly 100-fold compared to in-memory workflows such as Scanpy.",
-      "stars": 314
+      "stars": 315
     },
     {
       "name": "zUMIs",
@@ -478,6 +478,15 @@
       "stars": 266
     },
     {
+      "name": "BayesPrism",
+      "url": "https://github.com/Danko-Lab/BayesPrism",
+      "owner": "Danko-Lab",
+      "repo": "BayesPrism",
+      "category": "RNA-seq",
+      "description": "Bayesian cell Proportion Reconstruction Inferred using Statistical Marginalization (BayesPrism): A Fully Bayesian Inference of Tumor Microenvironment composition and gene expression.",
+      "stars": 257
+    },
+    {
       "name": "LIANA",
       "url": "https://github.com/saezlab/liana/",
       "owner": "saezlab",
@@ -485,15 +494,6 @@
       "category": "Cellular interactions/communication",
       "description": "LIANA enables the use of any combination of ligand-receptor methods and resources, and their consensus. [Paper](https://www.nature.com/articles/s41467-022-30755-0)",
       "stars": 257
-    },
-    {
-      "name": "BayesPrism",
-      "url": "https://github.com/Danko-Lab/BayesPrism",
-      "owner": "Danko-Lab",
-      "repo": "BayesPrism",
-      "category": "RNA-seq",
-      "description": "Bayesian cell Proportion Reconstruction Inferred using Statistical Marginalization (BayesPrism): A Fully Bayesian Inference of Tumor Microenvironment composition and gene expression.",
-      "stars": 256
     },
     {
       "name": "Muscat",
@@ -541,21 +541,21 @@
       "stars": 229
     },
     {
-      "name": "alevin-fry",
-      "url": "https://github.com/COMBINE-lab/alevin-fry",
-      "owner": "COMBINE-lab",
-      "repo": "alevin-fry",
-      "category": "RNA-seq",
-      "description": "Rapid, accurate and memory-frugal preprocessing of single-cell and single-nucleus RNA-seq data.",
-      "stars": 220
-    },
-    {
       "name": "torchdr",
       "url": "https://github.com/TorchDR/TorchDR",
       "owner": "TorchDR",
       "repo": "TorchDR",
       "category": "Dimension reduction",
       "description": "Dimensionality reduction toolbox using PyTorch, featuring various algorithms such as TSNE, UMAP, and more. Supports GPU acceleration to maximize computational efficiency.",
+      "stars": 221
+    },
+    {
+      "name": "alevin-fry",
+      "url": "https://github.com/COMBINE-lab/alevin-fry",
+      "owner": "COMBINE-lab",
+      "repo": "alevin-fry",
+      "category": "RNA-seq",
+      "description": "Rapid, accurate and memory-frugal preprocessing of single-cell and single-nucleus RNA-seq data.",
       "stars": 220
     },
     {
@@ -700,7 +700,7 @@
       "repo": "deepcpg",
       "category": "Epigenomics",
       "description": "DeepCpG is a deep neural network for predicting the methylation state of CpG dinucleotides in multiple cells. It allows to accurately impute incomplete DNA methylation profiles, to discover predictive sequence motifs, and to quantify the effect of sequence mutations.",
-      "stars": 155
+      "stars": 154
     },
     {
       "name": "EpiScanpy",
@@ -775,6 +775,24 @@
       "stars": 139
     },
     {
+      "name": "CellTrek",
+      "url": "https://github.com/navinlabcode/CellTrek",
+      "owner": "navinlabcode",
+      "repo": "CellTrek",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 139
+    },
+    {
+      "name": "AtacWorks",
+      "url": "https://github.com/clara-parabricks/AtacWorks",
+      "owner": "clara-parabricks",
+      "repo": "AtacWorks",
+      "category": "Epigenomics",
+      "description": "AtacWorks is a deep learning tool to denoise and identify accessible chromatin regions from low-coverage, low cell count, or low-quality ATAC-seq data. AtacWorks can denoise signal and identify peaks from rare cellular subtypes in a mixed population. [Biorxiv](https://www.biorxiv.org/content/10.1101/829481v2)",
+      "stars": 138
+    },
+    {
       "name": "Sinto",
       "url": "https://github.com/timoast/sinto",
       "owner": "timoast",
@@ -784,30 +802,12 @@
       "stars": 138
     },
     {
-      "name": "CellTrek",
-      "url": "https://github.com/navinlabcode/CellTrek",
-      "owner": "navinlabcode",
-      "repo": "CellTrek",
-      "category": "Spatial transcriptomics",
-      "description": "",
-      "stars": 138
-    },
-    {
       "name": "memento-de",
       "url": "https://github.com/yelabucsf/scrna-parameter-estimation",
       "owner": "yelabucsf",
       "repo": "scrna-parameter-estimation",
       "category": "RNA-seq",
       "description": "Method-of-moments estimators for parameter estimation, with efficient resampling. Associated [paper](<https://www.cell.com/cell/fulltext/S0092-8674(24)01144-9>).",
-      "stars": 137
-    },
-    {
-      "name": "AtacWorks",
-      "url": "https://github.com/clara-parabricks/AtacWorks",
-      "owner": "clara-parabricks",
-      "repo": "AtacWorks",
-      "category": "Epigenomics",
-      "description": "AtacWorks is a deep learning tool to denoise and identify accessible chromatin regions from low-coverage, low cell count, or low-quality ATAC-seq data. AtacWorks can denoise signal and identify peaks from rare cellular subtypes in a mixed population. [Biorxiv](https://www.biorxiv.org/content/10.1101/829481v2)",
       "stars": 137
     },
     {
@@ -1114,7 +1114,7 @@
       "repo": "geosketch",
       "category": "Cell subsampling",
       "description": "Method to subsample massive scRNA-seq datasets while preserving rare cell states. Resulting \u201csketch\u201d accelerates clustering, visualization, and integration analyses. [Paper](https://doi.org/10.1016/j.cels.2019.05.003)",
-      "stars": 97
+      "stars": 98
     },
     {
       "name": "Cell_BLAST",
@@ -1468,15 +1468,6 @@
       "stars": 49
     },
     {
-      "name": "scExtract",
-      "url": "https://github.com/yxwucq/scExtract",
-      "owner": "yxwucq",
-      "repo": "scExtract",
-      "category": "Cell type identification and classification",
-      "description": "scExtract is a tool for automating annotation and integration of published single-cell RNA-seq datas. This tool uses LLMs agents to extract relevant information from scientific articles, process the data, and use annotations to guide multi-datasets integration.",
-      "stars": 48
-    },
-    {
       "name": "NetworkInference",
       "url": "https://github.com/Tchanders/NetworkInference.jl",
       "owner": "Tchanders",
@@ -1492,6 +1483,15 @@
       "repo": "ACTIONet",
       "category": "Archetypal analysis",
       "description": "A multiresolution framework that combines archetypal analysis with manifold learning to characterize continuous single-cell state landscapes. [A multiresolution framework to characterize single-cell state landscapes](https://doi.org/10.1038/s41467-020-18416-6).",
+      "stars": 47
+    },
+    {
+      "name": "scExtract",
+      "url": "https://github.com/yxwucq/scExtract",
+      "owner": "yxwucq",
+      "repo": "scExtract",
+      "category": "Cell type identification and classification",
+      "description": "scExtract is a tool for automating annotation and integration of published single-cell RNA-seq datas. This tool uses LLMs agents to extract relevant information from scientific articles, process the data, and use annotations to guide multi-datasets integration.",
       "stars": 47
     },
     {
@@ -2908,5 +2908,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-07 07:15:46 UTC"
+  "updated": "2026-12-08 10:28:20 UTC"
 }
