@@ -106,7 +106,7 @@
       "repo": "CellChat",
       "category": "Cellular interactions/communication",
       "description": "It predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. [Paper](https://www.nature.com/articles/s41467-021-21246-9)",
-      "stars": 789
+      "stars": 788
     },
     {
       "name": "kallisto",
@@ -142,7 +142,7 @@
       "repo": "inferCNV",
       "category": "Copy number analysis",
       "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
-      "stars": 692
+      "stars": 691
     },
     {
       "name": "SCP",
@@ -169,7 +169,7 @@
       "repo": "squidpy",
       "category": "Spatial transcriptomics",
       "description": "Squidpy is a Python package for the analysis and visualization of spatial molecular data. It provides tools to process, analyze, and visualize spatial transcriptomics data, including spatially resolved transcriptomics and spatial proteomics. [Squidpy: a scalable framework for spatial omics data analysis](https://www.nature.com/articles/s41592-021-01264-7).",
-      "stars": 621
+      "stars": 622
     },
     {
       "name": "ffq",
@@ -241,7 +241,7 @@
       "repo": "CellphoneDB",
       "category": "Cellular interactions/communication",
       "description": "Publicly available repository of curated receptors, ligands and their interactions in humam (subunit architecture is included for both ligands and receptors, representing heteromeric complexes accurately). [Paper](https://www.nature.com/articles/s41596-020-0292-x)",
-      "stars": 494
+      "stars": 493
     },
     {
       "name": "GLUE",
@@ -277,7 +277,7 @@
       "repo": "liger",
       "category": "Multi-assay data integration",
       "description": "LIGER (Linked Inference of Genomic Experimental Relationships) is a package for integrating and analyzing multiple single-cell datasets. [Single-Cell Multi-omic Integration Compares and Contrasts Features of Brain Cell Identity](https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5)",
-      "stars": 436
+      "stars": 435
     },
     {
       "name": "scFoundation",
@@ -295,7 +295,7 @@
       "repo": "rapids_singlecell",
       "category": "RNA-seq",
       "description": "A GPU-accelerated tool leveraging RAPIDS for scRNA analysis. Seamless scverse compatibility for efficient single-cell data processing and analysis. Replcates features from Scanpy, while also incorporating select functionalities from Squidpy and Decoupler.",
-      "stars": 414
+      "stars": 415
     },
     {
       "name": "Giotto Suite",
@@ -385,7 +385,7 @@
       "repo": "immunarch",
       "category": "Other applications",
       "description": "R Package for Fast and Painless Exploration of Single-cell and Bulk T-cell/Antibody Immune Repertoires",
-      "stars": 343
+      "stars": 341
     },
     {
       "name": "octopus",
@@ -403,7 +403,7 @@
       "repo": "copykat",
       "category": "Copy number analysis",
       "description": "Inference of genomic copy number and subclonal structure from scRNA-seq data. Outperforms _inferCNV_. [Paper](https://doi.org/10.1038/s41587-020-00795-2)",
-      "stars": 318
+      "stars": 317
     },
     {
       "name": "BPCells",
@@ -412,7 +412,7 @@
       "repo": "BPCells",
       "category": "Other applications",
       "description": "A package for high performance single cell analysis of RNA-seq and ATAC-seq datasets. BPCells provides disk-backed streaming calculations that reduce memory requirements for normalization and PCA of large scRNA-seq datasets by nearly 100-fold compared to in-memory workflows such as Scanpy.",
-      "stars": 315
+      "stars": 316
     },
     {
       "name": "zUMIs",
@@ -421,7 +421,7 @@
       "repo": "zUMIs",
       "category": "RNA-seq",
       "description": "[zUMIs: A fast and flexible pipeline to process RNA-seq data with UMIs.](https://www.biorxiv.org/content/early/2017/10/18/153940)",
-      "stars": 299
+      "stars": 300
     },
     {
       "name": "Sopa",
@@ -583,7 +583,7 @@
       "repo": "cellassign",
       "category": "Cell type identification and classification",
       "description": "Automated, probabilistic assignment of scRNA-seq to known types. `cellassign` automatically assigns single-cell RNA-seq data to known cell types across thousands of cells accounting for patient and batch specific effects. Information about a priori known markers for cell types is provided as input to the model. cellassign then probabilistically assigns each cell to a cell type, removing subjective biases from typical unsupervised clustering workflows. [bioRxiv](https://www.biorxiv.org/content/early/2019/01/16/521914)",
-      "stars": 216
+      "stars": 215
     },
     {
       "name": "Spectra",
@@ -955,21 +955,21 @@
       "stars": 112
     },
     {
-      "name": "SCCAF",
-      "url": "https://github.com/SCCAF/sccaf",
-      "owner": "SCCAF",
-      "repo": "sccaf",
-      "category": "RNA-seq",
-      "description": "",
-      "stars": 111
-    },
-    {
       "name": "CASSIA",
       "url": "https://github.com/ElliotXie/CASSIA",
       "owner": "ElliotXie",
       "repo": "CASSIA",
       "category": "Cell type identification and classification",
       "description": "CASSIA is a multi-agent large language model (LLM) framework for automated, reference-free, and interpretable cell type annotation of single-cell RNA-seq data. It includes dedicated agents for annotation, validation, formatting, quality scoring, and reporting, along with optional modules for subclustering, uncertainty quantification, retrieval-augmented generation (RAG), and annotation refinement via the Annotation Boost agent. CASSIA has been applied to correct errors in gold-standard annotations, detect mixed cell types, and accurately annotate rare cell populations across diverse species. [CASSIA: a multi-agent large language model for automated and interpretable cell annotation (Nature Communications 2025)](https://www.nature.com/articles/s41467-025-67084-x)",
+      "stars": 112
+    },
+    {
+      "name": "SCCAF",
+      "url": "https://github.com/SCCAF/sccaf",
+      "owner": "SCCAF",
+      "repo": "sccaf",
+      "category": "RNA-seq",
+      "description": "",
       "stars": 111
     },
     {
@@ -1981,6 +1981,15 @@
       "stars": 23
     },
     {
+      "name": "Normalisr",
+      "url": "https://github.com/lingfeiwang/normalisr",
+      "owner": "lingfeiwang",
+      "repo": "normalisr",
+      "category": "Gene regulatory network identification",
+      "description": "Normalisr infers Gene Regulatory Networks from Perturb-seq and other single-cell CRISPR screens. Its normalization and statistical association testing framework also unifies single-cell differential expression and co-expression. [Single-cell normalization and association testing unifying CRISPR screen and gene co-expression analyses with Normalisr](https://doi.org/10.1038/s41467-021-26682-1).",
+      "stars": 23
+    },
+    {
       "name": "switchde",
       "url": "http://github.com/kieranrcampbell/switchde",
       "owner": "kieranrcampbell",
@@ -2068,15 +2077,6 @@
       "repo": "GPfates",
       "category": "RNA-seq",
       "description": "Model transcriptional cell fates as mixtures of Gaussian Processes",
-      "stars": 22
-    },
-    {
-      "name": "Normalisr",
-      "url": "https://github.com/lingfeiwang/normalisr",
-      "owner": "lingfeiwang",
-      "repo": "normalisr",
-      "category": "Gene regulatory network identification",
-      "description": "Normalisr infers Gene Regulatory Networks from Perturb-seq and other single-cell CRISPR screens. Its normalization and statistical association testing framework also unifies single-cell differential expression and co-expression. [Single-cell normalization and association testing unifying CRISPR screen and gene co-expression analyses with Normalisr](https://doi.org/10.1038/s41467-021-26682-1).",
       "stars": 22
     },
     {
@@ -2575,6 +2575,15 @@
       "stars": 7
     },
     {
+      "name": "OpenOmicsBench",
+      "url": "https://github.com/vxxqv/openomicsbench",
+      "owner": "vxxqv",
+      "repo": "openomicsbench",
+      "category": "Other applications",
+      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
+      "stars": 7
+    },
+    {
       "name": "MINGL",
       "url": "https://github.com/HickeyLab/Mingl/tree/main",
       "owner": "HickeyLab",
@@ -2626,15 +2635,6 @@
       "repo": "crc-singlecell-reference-mapping",
       "category": "Cell type identification and classification",
       "description": "Cross-cohort cell-type annotation of colorectal cancer scRNA-seq with scVI, scANVI and scArches: `scmap annotate` maps a query cohort onto a 63k-cell reference, with abstention, a latent-distance novelty score and conformal prediction sets whose coverage is measured under cohort and hospital shift.",
-      "stars": 6
-    },
-    {
-      "name": "OpenOmicsBench",
-      "url": "https://github.com/vxxqv/openomicsbench",
-      "owner": "vxxqv",
-      "repo": "openomicsbench",
-      "category": "Other applications",
-      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
       "stars": 6
     },
     {
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-09 10:35:15 UTC"
+  "updated": "2026-12-10 13:53:09 UTC"
 }
