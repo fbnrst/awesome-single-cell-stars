@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2637
+      "stars": 2642
     },
     {
       "name": "STAR",
@@ -106,7 +106,7 @@
       "repo": "CellChat",
       "category": "Cellular interactions/communication",
       "description": "It predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. [Paper](https://www.nature.com/articles/s41467-021-21246-9)",
-      "stars": 788
+      "stars": 787
     },
     {
       "name": "kallisto",
@@ -142,7 +142,7 @@
       "repo": "inferCNV",
       "category": "Copy number analysis",
       "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
-      "stars": 691
+      "stars": 692
     },
     {
       "name": "SCP",
@@ -1243,6 +1243,15 @@
       "stars": 73
     },
     {
+      "name": "DeepSpot-M",
+      "url": "https://github.com/ratschlab/DeepSpotM",
+      "owner": "ratschlab",
+      "repo": "DeepSpotM",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 73
+    },
+    {
       "name": "CellNEST",
       "url": "https://github.com/schwartzlab-methods/CellNEST",
       "owner": "schwartzlab-methods",
@@ -1258,15 +1267,6 @@
       "repo": "scE2G",
       "category": "Epigenomics",
       "description": "Family of models to predict enhancer-gene regulation based on single-cell data. These models use features derived from either single-cell ATAC-seq or multiomicRNA and ATAC-seq data in supervised classifiers trained on a new harmonized CRISPR perturbation dataset including over 13,000 examples.",
-      "stars": 71
-    },
-    {
-      "name": "DeepSpot-M",
-      "url": "https://github.com/ratschlab/DeepSpotM",
-      "owner": "ratschlab",
-      "repo": "DeepSpotM",
-      "category": "Spatial transcriptomics",
-      "description": "",
       "stars": 71
     },
     {
@@ -1558,15 +1558,6 @@
       "stars": 42
     },
     {
-      "name": "bindSC",
-      "url": "https://github.com/KChen-lab/bindSC",
-      "owner": "KChen-lab",
-      "repo": "bindSC",
-      "category": "Multi-assay data integration",
-      "description": "bindSC (Bi-dimensional INtegration of multi-omics Data from Single Cell sequencing technologies) is an R package for single cell multi-omic integration analysis, developed and maintained by Ken chen's lab in MDACC. bindSC is developed to address the challenge of single-cell multi-omic data integration that consists of unpaired cells measured with unmatched features across modalities. [Bi-order multimodal integration of single-cell data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-022-02679-x)",
-      "stars": 42
-    },
-    {
       "name": "sircel",
       "url": "https://github.com/pachterlab/Sircel",
       "owner": "pachterlab",
@@ -1600,6 +1591,15 @@
       "repo": "monet",
       "category": "Cell projection and unimodal integration",
       "description": "A package for analyzing and integrating scRNA-Seq data using PCA-based latent spaces.",
+      "stars": 41
+    },
+    {
+      "name": "bindSC",
+      "url": "https://github.com/KChen-lab/bindSC",
+      "owner": "KChen-lab",
+      "repo": "bindSC",
+      "category": "Multi-assay data integration",
+      "description": "bindSC (Bi-dimensional INtegration of multi-omics Data from Single Cell sequencing technologies) is an R package for single cell multi-omic integration analysis, developed and maintained by Ken chen's lab in MDACC. bindSC is developed to address the challenge of single-cell multi-omic data integration that consists of unpaired cells measured with unmatched features across modalities. [Bi-order multimodal integration of single-cell data](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-022-02679-x)",
       "stars": 41
     },
     {
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-11 14:23:55 UTC"
+  "updated": "2026-12-12 14:15:49 UTC"
 }
