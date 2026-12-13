@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1688
+      "stars": 1689
     },
     {
       "name": "gget",
@@ -1405,6 +1405,15 @@
       "stars": 52
     },
     {
+      "name": "scDEED",
+      "url": "https://github.com/JSB-UCLA/scDEED",
+      "owner": "JSB-UCLA",
+      "repo": "scDEED",
+      "category": "Dimension reduction",
+      "description": "",
+      "stars": 52
+    },
+    {
       "name": "STAligner",
       "url": "https://github.com/zhoux85/STAligner",
       "owner": "zhoux85",
@@ -1412,15 +1421,6 @@
       "category": "Spatial transcriptomics",
       "description": "",
       "stars": 52
-    },
-    {
-      "name": "scDEED",
-      "url": "https://github.com/JSB-UCLA/scDEED",
-      "owner": "JSB-UCLA",
-      "repo": "scDEED",
-      "category": "Dimension reduction",
-      "description": "",
-      "stars": 51
     },
     {
       "name": "SCnorm",
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-12 14:15:49 UTC"
+  "updated": "2026-12-13 12:37:16 UTC"
 }
