@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2642
+      "stars": 2641
     },
     {
       "name": "STAR",
@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1689
+      "stars": 1690
     },
     {
       "name": "gget",
@@ -259,7 +259,7 @@
       "repo": "cell2location",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 470
+      "stars": 469
     },
     {
       "name": "GEARS",
@@ -271,21 +271,21 @@
       "stars": 437
     },
     {
-      "name": "LIGER",
-      "url": "https://github.com/welch-lab/liger",
-      "owner": "welch-lab",
-      "repo": "liger",
-      "category": "Multi-assay data integration",
-      "description": "LIGER (Linked Inference of Genomic Experimental Relationships) is a package for integrating and analyzing multiple single-cell datasets. [Single-Cell Multi-omic Integration Compares and Contrasts Features of Brain Cell Identity](https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5)",
-      "stars": 435
-    },
-    {
       "name": "scFoundation",
       "url": "https://github.com/biomap-research/scFoundation",
       "owner": "biomap-research",
       "repo": "scFoundation",
       "category": "Single cell large model",
       "description": "",
+      "stars": 436
+    },
+    {
+      "name": "LIGER",
+      "url": "https://github.com/welch-lab/liger",
+      "owner": "welch-lab",
+      "repo": "liger",
+      "category": "Multi-assay data integration",
+      "description": "LIGER (Linked Inference of Genomic Experimental Relationships) is a package for integrating and analyzing multiple single-cell datasets. [Single-Cell Multi-omic Integration Compares and Contrasts Features of Brain Cell Identity](https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5)",
       "stars": 435
     },
     {
@@ -547,7 +547,7 @@
       "repo": "TorchDR",
       "category": "Dimension reduction",
       "description": "Dimensionality reduction toolbox using PyTorch, featuring various algorithms such as TSNE, UMAP, and more. Supports GPU acceleration to maximize computational efficiency.",
-      "stars": 222
+      "stars": 223
     },
     {
       "name": "alevin-fry",
@@ -1018,15 +1018,6 @@
       "stars": 107
     },
     {
-      "name": "Snakemake single-cell-rna-seq workflow",
-      "url": "https://github.com/snakemake-workflows/single-cell-rna-seq",
-      "owner": "snakemake-workflows",
-      "repo": "single-cell-rna-seq",
-      "category": "Other applications",
-      "description": "An automated pipeline for single cell RNA-seq analysis.",
-      "stars": 106
-    },
-    {
       "name": "PASTE",
       "url": "https://github.com/raphael-group/paste",
       "owner": "raphael-group",
@@ -1042,6 +1033,15 @@
       "repo": "RNAnorm",
       "category": "RNA-seq",
       "description": "Python implementation of common RNA-seq normalization methods (CPM, FPKM, TPM, UQ, CUF, TMM, CTF).",
+      "stars": 105
+    },
+    {
+      "name": "Snakemake single-cell-rna-seq workflow",
+      "url": "https://github.com/snakemake-workflows/single-cell-rna-seq",
+      "owner": "snakemake-workflows",
+      "repo": "single-cell-rna-seq",
+      "category": "Other applications",
+      "description": "An automated pipeline for single cell RNA-seq analysis.",
       "stars": 105
     },
     {
@@ -1105,7 +1105,7 @@
       "repo": "geosketch",
       "category": "Cell subsampling",
       "description": "Method to subsample massive scRNA-seq datasets while preserving rare cell states. Resulting \u201csketch\u201d accelerates clustering, visualization, and integration analyses. [Paper](https://doi.org/10.1016/j.cels.2019.05.003)",
-      "stars": 99
+      "stars": 100
     },
     {
       "name": "solo",
@@ -1819,6 +1819,15 @@
       "stars": 29
     },
     {
+      "name": "AESTETIK",
+      "url": "https://github.com/ratschlab/aestetik",
+      "owner": "ratschlab",
+      "repo": "aestetik",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 29
+    },
+    {
       "name": "scSVA",
       "url": "https://github.com/klarman-cell-observatory/scSVA",
       "owner": "klarman-cell-observatory",
@@ -1852,15 +1861,6 @@
       "repo": "SignacX",
       "category": "Cell type identification and classification",
       "description": "Signac classifies the cellular phenotype for each individual cell in scRNA-seq data using neural networks trained with sorted bulk gene expression data from the Human Primary Cell Atlas. Signac can: map cells from one data set to another, classify non-human single cell data, identify novel cell types, and classify single cell data across many tissues, diseases and technologies. [Cell type classification and discovery across diseases, technologies and tissues reveals conserved gene signatures and enables standardized single-cell readouts](https://www.biorxiv.org/content/10.1101/2021.02.01.429207v3.full)",
-      "stars": 28
-    },
-    {
-      "name": "AESTETIK",
-      "url": "https://github.com/ratschlab/aestetik",
-      "owner": "ratschlab",
-      "repo": "aestetik",
-      "category": "Spatial transcriptomics",
-      "description": "",
       "stars": 28
     },
     {
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-13 12:37:16 UTC"
+  "updated": "2026-12-14 13:20:36 UTC"
 }
