@@ -7,7 +7,7 @@
       "repo": "seurat",
       "category": "RNA-seq",
       "description": "It contains easy-to-use implementations of commonly used analytical techniques, including the identification of highly variable genes, dimensionality reduction (PCA, ICA, t-SNE), standard unsupervised clustering algorithms (density clustering, hierarchical clustering, k-means), and the discovery of differentially expressed genes and markers.",
-      "stars": 2828
+      "stars": 2827
     },
     {
       "name": "Scanpy",
@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2641
+      "stars": 2642
     },
     {
       "name": "STAR",
@@ -25,7 +25,43 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2302
+      "stars": 2304
+    },
+    {
+      "name": "gimVI",
+      "url": "https://github.com/YosefLab/scVI",
+      "owner": "YosefLab",
+      "repo": "scVI",
+      "category": "Multi-assay data integration",
+      "description": "gimVI is a joint generative model for imputation of missing genes in spatial transcriptomics assay from unpaired scRNA-seq data. [A joint model of unpaired data from scRNA-seq and spatial transcriptomics for",
+      "stars": 1744
+    },
+    {
+      "name": "MultiVI",
+      "url": "https://github.com/scverse/scvi-tools",
+      "owner": "scverse",
+      "repo": "scvi-tools",
+      "category": "Multi-assay data integration",
+      "description": "MultiVI is a probabilistic framework that leverages deep neural networks to jointly analyze scRNA, scATAC and multiomic (scRNA + scATAC) data. [MultiVI: deep generative model for the integration of multi-modal data](https://www.biorxiv.org/content/10.1101/2021.08.20.457057v1)",
+      "stars": 1744
+    },
+    {
+      "name": "TotalVI",
+      "url": "https://github.com/YosefLab/scVI",
+      "owner": "YosefLab",
+      "repo": "scVI",
+      "category": "Multi-assay data integration",
+      "description": "Total Variational Inference (totalVI) is a coupled generative model and inference procedure for CITE-seq data. TotalVI deals with modelisation of the background noise of protein measurements, harmonization of multiple CITE-seq experiments and imputation of missing proteins. [A Joint Model of RNA Expression and Surface Protein Abundance in Single Cells](https://www.biorxiv.org/content/biorxiv/early/2019/10/07/791947.full)",
+      "stars": 1744
+    },
+    {
+      "name": "DestVI",
+      "url": "https://github.com/scverse/scvi-tools",
+      "owner": "scverse",
+      "repo": "scvi-tools",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 1744
     },
     {
       "name": "scVI",
@@ -43,42 +79,6 @@
       "repo": "scVI",
       "category": "Cell type identification and classification",
       "description": "single-cell ANnotation using Variational Inference (scANVI) is a semi-supervised variant of scVI designed to leverage any available cell state annotations \u2014 for instance when only one data set in a cohort is annotated, or when only a few cells in a single data set can be labeled using marker genes. [Harmonization and Annotation of Single-cell Transcriptomics data with Deep Generative Models](https://www.biorxiv.org/content/biorxiv/early/2019/01/29/532895.full)",
-      "stars": 1743
-    },
-    {
-      "name": "gimVI",
-      "url": "https://github.com/YosefLab/scVI",
-      "owner": "YosefLab",
-      "repo": "scVI",
-      "category": "Multi-assay data integration",
-      "description": "gimVI is a joint generative model for imputation of missing genes in spatial transcriptomics assay from unpaired scRNA-seq data. [A joint model of unpaired data from scRNA-seq and spatial transcriptomics for",
-      "stars": 1743
-    },
-    {
-      "name": "MultiVI",
-      "url": "https://github.com/scverse/scvi-tools",
-      "owner": "scverse",
-      "repo": "scvi-tools",
-      "category": "Multi-assay data integration",
-      "description": "MultiVI is a probabilistic framework that leverages deep neural networks to jointly analyze scRNA, scATAC and multiomic (scRNA + scATAC) data. [MultiVI: deep generative model for the integration of multi-modal data](https://www.biorxiv.org/content/10.1101/2021.08.20.457057v1)",
-      "stars": 1743
-    },
-    {
-      "name": "TotalVI",
-      "url": "https://github.com/YosefLab/scVI",
-      "owner": "YosefLab",
-      "repo": "scVI",
-      "category": "Multi-assay data integration",
-      "description": "Total Variational Inference (totalVI) is a coupled generative model and inference procedure for CITE-seq data. TotalVI deals with modelisation of the background noise of protein measurements, harmonization of multiple CITE-seq experiments and imputation of missing proteins. [A Joint Model of RNA Expression and Surface Protein Abundance in Single Cells](https://www.biorxiv.org/content/biorxiv/early/2019/10/07/791947.full)",
-      "stars": 1743
-    },
-    {
-      "name": "DestVI",
-      "url": "https://github.com/scverse/scvi-tools",
-      "owner": "scverse",
-      "repo": "scvi-tools",
-      "category": "Spatial transcriptomics",
-      "description": "",
       "stars": 1743
     },
     {
@@ -160,7 +160,7 @@
       "repo": "mLLMCelltype",
       "category": "Cell type identification and classification",
       "description": "A multi-model framework for single-cell RNA-seq cell type annotation using large language models (LLMs). It implements an interactive consensus mechanism where multiple LLMs collaborate to reach agreement on cell type annotations, with uncertainty quantification through consensus proportion and entropy metrics. Supports OpenAI, Anthropic, Google, and Alibaba models.",
-      "stars": 662
+      "stars": 663
     },
     {
       "name": "squidpy",
@@ -295,7 +295,7 @@
       "repo": "rapids_singlecell",
       "category": "RNA-seq",
       "description": "A GPU-accelerated tool leveraging RAPIDS for scRNA analysis. Seamless scverse compatibility for efficient single-cell data processing and analysis. Replcates features from Scanpy, while also incorporating select functionalities from Squidpy and Decoupler.",
-      "stars": 415
+      "stars": 416
     },
     {
       "name": "Giotto Suite",
@@ -412,7 +412,7 @@
       "repo": "BPCells",
       "category": "Other applications",
       "description": "A package for high performance single cell analysis of RNA-seq and ATAC-seq datasets. BPCells provides disk-backed streaming calculations that reduce memory requirements for normalization and PCA of large scRNA-seq datasets by nearly 100-fold compared to in-memory workflows such as Scanpy.",
-      "stars": 316
+      "stars": 317
     },
     {
       "name": "zUMIs",
@@ -775,6 +775,15 @@
       "stars": 139
     },
     {
+      "name": "Sinto",
+      "url": "https://github.com/timoast/sinto",
+      "owner": "timoast",
+      "repo": "sinto",
+      "category": "Other applications",
+      "description": "A toolkit for working with aligned single-cell reads. Includes functions to split BAM files by cell barcode, add cell barcodes as read tags, move cell barcode information to read groups, and create a scATAC-seq fragment file from a BAM file.",
+      "stars": 139
+    },
+    {
       "name": "CellTrek",
       "url": "https://github.com/navinlabcode/CellTrek",
       "owner": "navinlabcode",
@@ -790,15 +799,6 @@
       "repo": "AtacWorks",
       "category": "Epigenomics",
       "description": "AtacWorks is a deep learning tool to denoise and identify accessible chromatin regions from low-coverage, low cell count, or low-quality ATAC-seq data. AtacWorks can denoise signal and identify peaks from rare cellular subtypes in a mixed population. [Biorxiv](https://www.biorxiv.org/content/10.1101/829481v2)",
-      "stars": 138
-    },
-    {
-      "name": "Sinto",
-      "url": "https://github.com/timoast/sinto",
-      "owner": "timoast",
-      "repo": "sinto",
-      "category": "Other applications",
-      "description": "A toolkit for working with aligned single-cell reads. Includes functions to split BAM files by cell barcode, add cell barcodes as read tags, move cell barcode information to read groups, and create a scATAC-seq fragment file from a BAM file.",
       "stars": 138
     },
     {
@@ -838,6 +838,15 @@
       "stars": 134
     },
     {
+      "name": "clustifyr",
+      "url": "https://github.com/rnabioco/clustifyr",
+      "owner": "rnabioco",
+      "repo": "clustifyr",
+      "category": "Cell type identification and classification",
+      "description": "Classifies cells and clusters in single-cell RNA-seq experiments using external reference data, gene signatures, or marker gene lists.",
+      "stars": 129
+    },
+    {
       "name": "SC3",
       "url": "https://github.com/hemberg-lab/sc3",
       "owner": "hemberg-lab",
@@ -854,15 +863,6 @@
       "category": "Single cell large model",
       "description": "",
       "stars": 128
-    },
-    {
-      "name": "clustifyr",
-      "url": "https://github.com/rnabioco/clustifyr",
-      "owner": "rnabioco",
-      "repo": "clustifyr",
-      "category": "Cell type identification and classification",
-      "description": "Classifies cells and clusters in single-cell RNA-seq experiments using external reference data, gene signatures, or marker gene lists.",
-      "stars": 127
     },
     {
       "name": "SCEVAN",
@@ -1387,6 +1387,15 @@
       "stars": 55
     },
     {
+      "name": "scDEED",
+      "url": "https://github.com/JSB-UCLA/scDEED",
+      "owner": "JSB-UCLA",
+      "repo": "scDEED",
+      "category": "Dimension reduction",
+      "description": "",
+      "stars": 53
+    },
+    {
       "name": "Ginkgo",
       "url": "https://github.com/robertaboukhalil/ginkgo",
       "owner": "robertaboukhalil",
@@ -1402,15 +1411,6 @@
       "repo": "trendsceek",
       "category": "RNA-seq",
       "description": "[Identification of spatial expression trends in single-cell gene expression data](https://www.nature.com/articles/nmeth.4634)",
-      "stars": 52
-    },
-    {
-      "name": "scDEED",
-      "url": "https://github.com/JSB-UCLA/scDEED",
-      "owner": "JSB-UCLA",
-      "repo": "scDEED",
-      "category": "Dimension reduction",
-      "description": "",
       "stars": 52
     },
     {
@@ -2548,6 +2548,15 @@
       "stars": 8
     },
     {
+      "name": "OpenOmicsBench",
+      "url": "https://github.com/vxxqv/openomicsbench",
+      "owner": "vxxqv",
+      "repo": "openomicsbench",
+      "category": "Other applications",
+      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
+      "stars": 8
+    },
+    {
       "name": "mfa",
       "url": "https://github.com/kieranrcampbell/mfa",
       "owner": "kieranrcampbell",
@@ -2575,15 +2584,6 @@
       "stars": 7
     },
     {
-      "name": "OpenOmicsBench",
-      "url": "https://github.com/vxxqv/openomicsbench",
-      "owner": "vxxqv",
-      "repo": "openomicsbench",
-      "category": "Other applications",
-      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
-      "stars": 7
-    },
-    {
       "name": "MINGL",
       "url": "https://github.com/HickeyLab/Mingl/tree/main",
       "owner": "HickeyLab",
@@ -2608,6 +2608,15 @@
       "repo": "scSPARKL",
       "category": "RNA-seq",
       "description": "An Apache spark based approach for performing of preprocessing and downstream analysis of scRNA-seq data.",
+      "stars": 6
+    },
+    {
+      "name": "sctrial",
+      "url": "https://github.com/TheOmarLab/sctrial",
+      "owner": "TheOmarLab",
+      "repo": "sctrial",
+      "category": "Marker and differential gene expression identification",
+      "description": "Participant-level differential analysis of longitudinal single-cell RNA-seq data from clinical trials and translational studies, matching the estimand to the study design (difference-in-differences, paired within-participant change or two-group comparison). Associated [preprint](https://doi.org/10.64898/2026.04.02.716219).",
       "stars": 6
     },
     {
@@ -2644,15 +2653,6 @@
       "repo": "OEFinder",
       "category": "RNA-seq",
       "description": "Identify ordering effect genes in single cell RNA-seq data. OEFinder shiny impelemention depends on packages shiny, shinyFiles, gdata, and EBSeq.",
-      "stars": 5
-    },
-    {
-      "name": "sctrial",
-      "url": "https://github.com/TheOmarLab/sctrial",
-      "owner": "TheOmarLab",
-      "repo": "sctrial",
-      "category": "Marker and differential gene expression identification",
-      "description": "Participant-level differential analysis of longitudinal single-cell RNA-seq data from clinical trials and translational studies, matching the estimand to the study design (difference-in-differences, paired within-participant change or two-group comparison). Associated [preprint](https://doi.org/10.64898/2026.04.02.716219).",
       "stars": 5
     },
     {
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-14 13:20:36 UTC"
+  "updated": "2026-12-15 19:03:22 UTC"
 }
