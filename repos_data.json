@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2642
+      "stars": 2644
     },
     {
       "name": "STAR",
@@ -25,7 +25,25 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2304
+      "stars": 2306
+    },
+    {
+      "name": "scVI",
+      "url": "https://github.com/YosefLab/scVI",
+      "owner": "YosefLab",
+      "repo": "scVI",
+      "category": "RNA-seq",
+      "description": "scVI is a ready-to-use scalable framework for the probabilistic representation and analysis of gene expression in single cells (batch correction, visualization, clustering, and differential expression). [Deep generative modeling for single-cell transcriptomics](https://www.nature.com/articles/s41592-018-0229-2)",
+      "stars": 1744
+    },
+    {
+      "name": "scANVI",
+      "url": "https://github.com/YosefLab/scVI",
+      "owner": "YosefLab",
+      "repo": "scVI",
+      "category": "Cell type identification and classification",
+      "description": "single-cell ANnotation using Variational Inference (scANVI) is a semi-supervised variant of scVI designed to leverage any available cell state annotations \u2014 for instance when only one data set in a cohort is annotated, or when only a few cells in a single data set can be labeled using marker genes. [Harmonization and Annotation of Single-cell Transcriptomics data with Deep Generative Models](https://www.biorxiv.org/content/biorxiv/early/2019/01/29/532895.full)",
+      "stars": 1744
     },
     {
       "name": "gimVI",
@@ -62,24 +80,6 @@
       "category": "Spatial transcriptomics",
       "description": "",
       "stars": 1744
-    },
-    {
-      "name": "scVI",
-      "url": "https://github.com/YosefLab/scVI",
-      "owner": "YosefLab",
-      "repo": "scVI",
-      "category": "RNA-seq",
-      "description": "scVI is a ready-to-use scalable framework for the probabilistic representation and analysis of gene expression in single cells (batch correction, visualization, clustering, and differential expression). [Deep generative modeling for single-cell transcriptomics](https://www.nature.com/articles/s41592-018-0229-2)",
-      "stars": 1743
-    },
-    {
-      "name": "scANVI",
-      "url": "https://github.com/YosefLab/scVI",
-      "owner": "YosefLab",
-      "repo": "scVI",
-      "category": "Cell type identification and classification",
-      "description": "single-cell ANnotation using Variational Inference (scANVI) is a semi-supervised variant of scVI designed to leverage any available cell state annotations \u2014 for instance when only one data set in a cohort is annotated, or when only a few cells in a single data set can be labeled using marker genes. [Harmonization and Annotation of Single-cell Transcriptomics data with Deep Generative Models](https://www.biorxiv.org/content/biorxiv/early/2019/01/29/532895.full)",
-      "stars": 1743
     },
     {
       "name": "scGPT",
@@ -169,7 +169,7 @@
       "repo": "squidpy",
       "category": "Spatial transcriptomics",
       "description": "Squidpy is a Python package for the analysis and visualization of spatial molecular data. It provides tools to process, analyze, and visualize spatial transcriptomics data, including spatially resolved transcriptomics and spatial proteomics. [Squidpy: a scalable framework for spatial omics data analysis](https://www.nature.com/articles/s41592-021-01264-7).",
-      "stars": 622
+      "stars": 623
     },
     {
       "name": "ffq",
@@ -205,7 +205,7 @@
       "repo": "scvelo",
       "category": "Pseudotime and trajectory inference",
       "description": "scVelo is a scalable toolkit for RNA velocity analysis in single cells. It generalizes the concept of RNA velocity by relaxing previously made assumptions with a dynamical model. It allows to identify putative driver genes, infer a latent time, estimate reaction rates of transcription, splicing and degradation, and detect competing kinetics.",
-      "stars": 517
+      "stars": 518
     },
     {
       "name": "dynamo",
@@ -232,7 +232,7 @@
       "repo": "spacexr",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 499
+      "stars": 500
     },
     {
       "name": "CellPhoneDB",
@@ -601,7 +601,7 @@
       "repo": "infercnvpy",
       "category": "Copy number analysis",
       "description": "A Python/Scanpy re-implementation of `inferCNV`. Significantly faster than the R version.",
-      "stars": 209
+      "stars": 210
     },
     {
       "name": "kb-python",
@@ -1150,7 +1150,7 @@
       "repo": "Sanity",
       "category": "Count modelling and normalization",
       "description": "(SAmpling-Noise-corrected Inference of Transcription ActivitY) is a Bayesian procedure that infers the log expression levels (log transcription quotients) of genes by filtering out Poisson noise from UMI count matrices. It estimates expression values and error bars directly without tunable parameters. [Bayesian inference of gene expression states from single-cell RNA-seq data. _Nature Biotechnology_ (2021](https://doi.org/10.1038/s41587-021-00875-x)",
-      "stars": 90
+      "stars": 89
     },
     {
       "name": "BASiCS",
@@ -2917,5 +2917,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-15 19:03:22 UTC"
+  "updated": "2026-12-16 11:28:32 UTC"
 }
