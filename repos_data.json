@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2310
+      "stars": 2312
     },
     {
       "name": "scVI",
@@ -34,7 +34,7 @@
       "repo": "scVI",
       "category": "RNA-seq",
       "description": "scVI is a ready-to-use scalable framework for the probabilistic representation and analysis of gene expression in single cells (batch correction, visualization, clustering, and differential expression). [Deep generative modeling for single-cell transcriptomics](https://www.nature.com/articles/s41592-018-0229-2)",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "scANVI",
@@ -43,7 +43,7 @@
       "repo": "scVI",
       "category": "Cell type identification and classification",
       "description": "single-cell ANnotation using Variational Inference (scANVI) is a semi-supervised variant of scVI designed to leverage any available cell state annotations \u2014 for instance when only one data set in a cohort is annotated, or when only a few cells in a single data set can be labeled using marker genes. [Harmonization and Annotation of Single-cell Transcriptomics data with Deep Generative Models](https://www.biorxiv.org/content/biorxiv/early/2019/01/29/532895.full)",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "gimVI",
@@ -52,7 +52,7 @@
       "repo": "scVI",
       "category": "Multi-assay data integration",
       "description": "gimVI is a joint generative model for imputation of missing genes in spatial transcriptomics assay from unpaired scRNA-seq data. [A joint model of unpaired data from scRNA-seq and spatial transcriptomics for",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "MultiVI",
@@ -61,7 +61,7 @@
       "repo": "scvi-tools",
       "category": "Multi-assay data integration",
       "description": "MultiVI is a probabilistic framework that leverages deep neural networks to jointly analyze scRNA, scATAC and multiomic (scRNA + scATAC) data. [MultiVI: deep generative model for the integration of multi-modal data](https://www.biorxiv.org/content/10.1101/2021.08.20.457057v1)",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "TotalVI",
@@ -70,7 +70,7 @@
       "repo": "scVI",
       "category": "Multi-assay data integration",
       "description": "Total Variational Inference (totalVI) is a coupled generative model and inference procedure for CITE-seq data. TotalVI deals with modelisation of the background noise of protein measurements, harmonization of multiple CITE-seq experiments and imputation of missing proteins. [A Joint Model of RNA Expression and Surface Protein Abundance in Single Cells](https://www.biorxiv.org/content/biorxiv/early/2019/10/07/791947.full)",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "DestVI",
@@ -79,7 +79,7 @@
       "repo": "scvi-tools",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 1743
+      "stars": 1742
     },
     {
       "name": "scGPT",
@@ -106,7 +106,7 @@
       "repo": "CellChat",
       "category": "Cellular interactions/communication",
       "description": "It predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. [Paper](https://www.nature.com/articles/s41467-021-21246-9)",
-      "stars": 787
+      "stars": 786
     },
     {
       "name": "kallisto",
@@ -127,15 +127,6 @@
       "stars": 724
     },
     {
-      "name": "NicheNet",
-      "url": "https://github.com/saeyslab/nichenetr",
-      "owner": "saeyslab",
-      "repo": "nichenetr",
-      "category": "Cellular interactions/communication",
-      "description": "To study intercellular communication from a computational perspective. It uses human or mouse gene expression data of interacting cells as input and combines this with a prior model that integrates existing knowledge on ligand-to-target signaling paths. This allows to predict ligand-receptor interactions that might drive gene expression changes in cells of interest. [Paper](https://www.nature.com/articles/s41592-019-0667-5)",
-      "stars": 694
-    },
-    {
       "name": "inferCNV",
       "url": "https://github.com/broadinstitute/inferCNV",
       "owner": "broadinstitute",
@@ -145,13 +136,22 @@
       "stars": 693
     },
     {
+      "name": "NicheNet",
+      "url": "https://github.com/saeyslab/nichenetr",
+      "owner": "saeyslab",
+      "repo": "nichenetr",
+      "category": "Cellular interactions/communication",
+      "description": "To study intercellular communication from a computational perspective. It uses human or mouse gene expression data of interacting cells as input and combines this with a prior model that integrates existing knowledge on ligand-to-target signaling paths. This allows to predict ligand-receptor interactions that might drive gene expression changes in cells of interest. [Paper](https://www.nature.com/articles/s41592-019-0667-5)",
+      "stars": 693
+    },
+    {
       "name": "SCP",
       "url": "https://github.com/zhanghao-njmu/SCP",
       "owner": "zhanghao-njmu",
       "repo": "SCP",
       "category": "RNA-seq",
       "description": "SCP(Single Cell Pipeline) is an R package that provides a comprehensive set of tools for single cell data processing and downstream analysis.",
-      "stars": 688
+      "stars": 687
     },
     {
       "name": "mLLMCelltype",
@@ -241,7 +241,7 @@
       "repo": "CellphoneDB",
       "category": "Cellular interactions/communication",
       "description": "Publicly available repository of curated receptors, ligands and their interactions in humam (subunit architecture is included for both ligands and receptors, representing heteromeric complexes accurately). [Paper](https://www.nature.com/articles/s41596-020-0292-x)",
-      "stars": 493
+      "stars": 492
     },
     {
       "name": "GLUE",
@@ -286,7 +286,7 @@
       "repo": "liger",
       "category": "Multi-assay data integration",
       "description": "LIGER (Linked Inference of Genomic Experimental Relationships) is a package for integrating and analyzing multiple single-cell datasets. [Single-Cell Multi-omic Integration Compares and Contrasts Features of Brain Cell Identity](https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5)",
-      "stars": 435
+      "stars": 433
     },
     {
       "name": "RAPIDS-singlecell",
@@ -397,15 +397,6 @@
       "stars": 327
     },
     {
-      "name": "CopyKAT",
-      "url": "https://github.com/navinlabcode/copykat",
-      "owner": "navinlabcode",
-      "repo": "copykat",
-      "category": "Copy number analysis",
-      "description": "Inference of genomic copy number and subclonal structure from scRNA-seq data. Outperforms _inferCNV_. [Paper](https://doi.org/10.1038/s41587-020-00795-2)",
-      "stars": 317
-    },
-    {
       "name": "BPCells",
       "url": "https://github.com/bnprks/BPCells",
       "owner": "bnprks",
@@ -413,6 +404,15 @@
       "category": "Other applications",
       "description": "A package for high performance single cell analysis of RNA-seq and ATAC-seq datasets. BPCells provides disk-backed streaming calculations that reduce memory requirements for normalization and PCA of large scRNA-seq datasets by nearly 100-fold compared to in-memory workflows such as Scanpy.",
       "stars": 317
+    },
+    {
+      "name": "CopyKAT",
+      "url": "https://github.com/navinlabcode/copykat",
+      "owner": "navinlabcode",
+      "repo": "copykat",
+      "category": "Copy number analysis",
+      "description": "Inference of genomic copy number and subclonal structure from scRNA-seq data. Outperforms _inferCNV_. [Paper](https://doi.org/10.1038/s41587-020-00795-2)",
+      "stars": 316
     },
     {
       "name": "zUMIs",
@@ -493,7 +493,7 @@
       "repo": "liana",
       "category": "Cellular interactions/communication",
       "description": "LIANA enables the use of any combination of ligand-receptor methods and resources, and their consensus. [Paper](https://www.nature.com/articles/s41467-022-30755-0)",
-      "stars": 257
+      "stars": 256
     },
     {
       "name": "Muscat",
@@ -601,7 +601,7 @@
       "repo": "infercnvpy",
       "category": "Copy number analysis",
       "description": "A Python/Scanpy re-implementation of `inferCNV`. Significantly faster than the R version.",
-      "stars": 210
+      "stars": 209
     },
     {
       "name": "kb-python",
@@ -649,13 +649,22 @@
       "stars": 182
     },
     {
+      "name": "Banksy",
+      "url": "https://github.com/prabhakarlab/Banksy",
+      "owner": "prabhakarlab",
+      "repo": "Banksy",
+      "category": "Spatial transcriptomics",
+      "description": "Spatial clustering algorithm that unifies cell typing and tissue domain segmentation in spatial transcriptomics.",
+      "stars": 174
+    },
+    {
       "name": "Novae",
       "url": "https://github.com/MICS-Lab/novae",
       "owner": "MICS-Lab",
       "repo": "novae",
       "category": "Spatial transcriptomics",
       "description": "Graph-based foundation model for spatial transcriptomics data. Zero-shot spatial domain inference, batch-effect correction, and many other features.",
-      "stars": 167
+      "stars": 168
     },
     {
       "name": "scPRINT",
@@ -730,6 +739,15 @@
       "stars": 150
     },
     {
+      "name": "cisTopic",
+      "url": "https://github.com/aertslab/cisTopic",
+      "owner": "aertslab",
+      "repo": "cisTopic",
+      "category": "Epigenomics",
+      "description": "A probabilistic framework used to simultaneously discover coaccessible enhancers and stable cell states from sparse single-cell epigenomics data. [cisTopic: cis-regulatory topic modeling on single-cell ATAC-seq data](https://www.nature.com/articles/s41592-019-0367-1)",
+      "stars": 150
+    },
+    {
       "name": "dropSeqPipe",
       "url": "https://github.com/Hoohm/dropSeqPipe",
       "owner": "Hoohm",
@@ -737,15 +755,6 @@
       "category": "Other applications",
       "description": "An automatic data handling pipeline for drop-seq/scrb-seq data. It runs from raw fastq.gz data until the final count matrix with QC plots along the way.",
       "stars": 150
-    },
-    {
-      "name": "cisTopic",
-      "url": "https://github.com/aertslab/cisTopic",
-      "owner": "aertslab",
-      "repo": "cisTopic",
-      "category": "Epigenomics",
-      "description": "A probabilistic framework used to simultaneously discover coaccessible enhancers and stable cell states from sparse single-cell epigenomics data. [cisTopic: cis-regulatory topic modeling on single-cell ATAC-seq data](https://www.nature.com/articles/s41592-019-0367-1)",
-      "stars": 149
     },
     {
       "name": "CyteType",
@@ -847,21 +856,21 @@
       "stars": 129
     },
     {
-      "name": "SC3",
-      "url": "https://github.com/hemberg-lab/sc3",
-      "owner": "hemberg-lab",
-      "repo": "sc3",
-      "category": "Cell clustering",
-      "description": "SC3 is a tool for the unsupervised clustering of cells from single cell RNA-Seq experiments.",
-      "stars": 128
-    },
-    {
       "name": "geneformer",
       "url": "https://github.com/jkobject/geneformer",
       "owner": "jkobject",
       "repo": "geneformer",
       "category": "Single cell large model",
       "description": "",
+      "stars": 129
+    },
+    {
+      "name": "SC3",
+      "url": "https://github.com/hemberg-lab/sc3",
+      "owner": "hemberg-lab",
+      "repo": "sc3",
+      "category": "Cell clustering",
+      "description": "SC3 is a tool for the unsupervised clustering of cells from single cell RNA-Seq experiments.",
       "stars": 128
     },
     {
@@ -1234,6 +1243,15 @@
       "stars": 76
     },
     {
+      "name": "DeepSpot-M",
+      "url": "https://github.com/ratschlab/DeepSpotM",
+      "owner": "ratschlab",
+      "repo": "DeepSpotM",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 74
+    },
+    {
       "name": "dsb",
       "url": "https://github.com/niaid/dsb",
       "owner": "niaid",
@@ -1243,13 +1261,13 @@
       "stars": 73
     },
     {
-      "name": "DeepSpot-M",
-      "url": "https://github.com/ratschlab/DeepSpotM",
-      "owner": "ratschlab",
-      "repo": "DeepSpotM",
-      "category": "Spatial transcriptomics",
-      "description": "",
-      "stars": 73
+      "name": "scE2G",
+      "url": "https://github.com/EngreitzLab/scE2G",
+      "owner": "EngreitzLab",
+      "repo": "scE2G",
+      "category": "Epigenomics",
+      "description": "Family of models to predict enhancer-gene regulation based on single-cell data. These models use features derived from either single-cell ATAC-seq or multiomicRNA and ATAC-seq data in supervised classifiers trained on a new harmonized CRISPR perturbation dataset including over 13,000 examples.",
+      "stars": 72
     },
     {
       "name": "CellNEST",
@@ -1259,15 +1277,6 @@
       "category": "Cellular interactions/communication",
       "description": "Cell Neural Networks on Spatial Transcriptomics (CellNEST) deciphers patterns of cell-cell communication by introducing relay-network detection that identifies ligand-receptor-ligand-receptor communication chains. Uses attention mechanisms to analyze spatial transcriptomics data, detect T cell homing signals, and predict new communication patterns in various cancer types. [Paper](https://www.nature.com/articles/s41592-025-02721-3)",
       "stars": 72
-    },
-    {
-      "name": "scE2G",
-      "url": "https://github.com/EngreitzLab/scE2G",
-      "owner": "EngreitzLab",
-      "repo": "scE2G",
-      "category": "Epigenomics",
-      "description": "Family of models to predict enhancer-gene regulation based on single-cell data. These models use features derived from either single-cell ATAC-seq or multiomicRNA and ATAC-seq data in supervised classifiers trained on a new harmonized CRISPR perturbation dataset including over 13,000 examples.",
-      "stars": 71
     },
     {
       "name": "CellCNN",
@@ -2701,6 +2710,15 @@
       "stars": 4
     },
     {
+      "name": "SAVE",
+      "url": "https://github.com/fdu-wangfeilab/sc-save",
+      "owner": "fdu-wangfeilab",
+      "repo": "sc-save",
+      "category": "Simulation",
+      "description": "Multi-condition single-cell RNA-seq generative framework combining LLM-guided Optimal Transport gene blocks with a Gene-Block Attention VAE and latent DiT Flow Matching for conditional cell synthesis, zero-shot batch correction, and perturbation prediction (`pip install sc-save`). [SAVE (ICLR 2026)](https://openreview.net/forum?id=l7QEoK4uDP).",
+      "stars": 4
+    },
+    {
       "name": "Truffle",
       "url": "https://github.com/euxhenh/Truffle",
       "owner": "euxhenh",
@@ -2917,5 +2935,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-21 04:51:17 UTC"
+  "updated": "2026-12-22 06:05:02 UTC"
 }
