@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2647
+      "stars": 2648
     },
     {
       "name": "STAR",
@@ -127,21 +127,21 @@
       "stars": 724
     },
     {
-      "name": "inferCNV",
-      "url": "https://github.com/broadinstitute/inferCNV",
-      "owner": "broadinstitute",
-      "repo": "inferCNV",
-      "category": "Copy number analysis",
-      "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
-      "stars": 693
-    },
-    {
       "name": "NicheNet",
       "url": "https://github.com/saeyslab/nichenetr",
       "owner": "saeyslab",
       "repo": "nichenetr",
       "category": "Cellular interactions/communication",
       "description": "To study intercellular communication from a computational perspective. It uses human or mouse gene expression data of interacting cells as input and combines this with a prior model that integrates existing knowledge on ligand-to-target signaling paths. This allows to predict ligand-receptor interactions that might drive gene expression changes in cells of interest. [Paper](https://www.nature.com/articles/s41592-019-0667-5)",
+      "stars": 694
+    },
+    {
+      "name": "inferCNV",
+      "url": "https://github.com/broadinstitute/inferCNV",
+      "owner": "broadinstitute",
+      "repo": "inferCNV",
+      "category": "Copy number analysis",
+      "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
       "stars": 693
     },
     {
@@ -187,7 +187,7 @@
       "repo": "DoubletFinder",
       "category": "Doublet Identification",
       "description": "Doublet detection in single-cell RNA sequencing data using artificial nearest neighbors. [BioRxiv](https://www.biorxiv.org/content/early/2018/06/20/352484)",
-      "stars": 578
+      "stars": 579
     },
     {
       "name": "PHATE - Potential of Heat-diffusion for Affinity-based Transition Embedding",
@@ -250,7 +250,7 @@
       "repo": "GLUE",
       "category": "Multi-assay data integration",
       "description": "GLUE (Graph-Linked Unified Embedding) is a deep learning method for unpaired single-cell multi-omics data integration and regulatory inference ([Paper](https://www.nature.com/articles/s41587-022-01284-4)).",
-      "stars": 488
+      "stars": 487
     },
     {
       "name": "cell2location",
@@ -340,7 +340,7 @@
       "repo": "TRUST4",
       "category": "Immune receptor profiling",
       "description": "[TRUST4: immune repertoire reconstruction from bulk and single-cell RNA-seq data](https://www.nature.com/articles/s41592-021-01142-2)",
-      "stars": 364
+      "stars": 363
     },
     {
       "name": "slingshot",
@@ -519,7 +519,7 @@
       "owner": "maayanlab",
       "repo": "clustergrammer",
       "category": "RNA-seq",
-      "description": "Interative web-based heatmap for visualizing and analyzing high dimensional biological data, including single-cell RNA-seq. Clustergrammer can be used within a Jupyter notebook as an interative widget that can be shared using GitHub and NBviewer, see [example notebook](http://nbviewer.jupyter.org/github/MaayanLab/CCLE_Clustergrammer/blob/master/notebooks/Clustergrammer_CCLE_Notebook.ipynb).",
+      "description": "Interactive web-based heatmap for visualizing and analyzing high dimensional biological data, including single-cell RNA-seq. Clustergrammer can be used within a Jupyter notebook as an interactive widget that can be shared using GitHub and NBviewer, see [example notebook](http://nbviewer.jupyter.org/github/MaayanLab/CCLE_Clustergrammer/blob/master/notebooks/Clustergrammer_CCLE_Notebook.ipynb).",
       "stars": 242
     },
     {
@@ -762,7 +762,7 @@
       "owner": "NygenAnalytics",
       "repo": "CyteType",
       "category": "Cell type identification and classification",
-      "description": "CyteType is a Python package for deep chracterization of cell clusters from single-cell RNA-seq data. This package interfaces with Anndata objects to call CyteType API.",
+      "description": "CyteType is a Python package for deep characterization of cell clusters from single-cell RNA-seq data. This package interfaces with Anndata objects to call CyteType API.",
       "stars": 144
     },
     {
@@ -924,7 +924,7 @@
       "owner": "ismms-himc",
       "repo": "clustergrammer2",
       "category": "RNA-seq",
-      "description": "Interative WebGL web-based heatmap for visualizing and analyzing single-cell high-dimensional and location-based biological data. Clustergrammer can be used within a Jupyter notebook as an interative widget that can be shared using GitHub and NBviewer, see [case studies](https://clustergrammer.readthedocs.io/case_studies.html).",
+      "description": "Interactive WebGL web-based heatmap for visualizing and analyzing single-cell high-dimensional and location-based biological data. Clustergrammer can be used within a Jupyter notebook as an interactive widget that can be shared using GitHub and NBviewer, see [case studies](https://clustergrammer.readthedocs.io/case_studies.html).",
       "stars": 121
     },
     {
@@ -946,21 +946,21 @@
       "stars": 115
     },
     {
-      "name": "DeepSort",
-      "url": "https://github.com/ZJUFanLab/DeepSort",
-      "owner": "ZJUFanLab",
-      "repo": "DeepSort",
-      "category": "Cell type identification and classification",
-      "description": "A reference-free cell-type annotation tool for single-cell RNA-seq data using deep learning with a weighted graph neural network, which is learned based on the most comprehensive single-cell transcriptomics atlases involving 764,741 cells across 88 tissues of human and mouse. [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.05.13.094953v1)",
-      "stars": 113
-    },
-    {
       "name": "CASSIA",
       "url": "https://github.com/ElliotXie/CASSIA",
       "owner": "ElliotXie",
       "repo": "CASSIA",
       "category": "Cell type identification and classification",
       "description": "CASSIA is a multi-agent large language model (LLM) framework for automated, reference-free, and interpretable cell type annotation of single-cell RNA-seq data. It includes dedicated agents for annotation, validation, formatting, quality scoring, and reporting, along with optional modules for subclustering, uncertainty quantification, retrieval-augmented generation (RAG), and annotation refinement via the Annotation Boost agent. CASSIA has been applied to correct errors in gold-standard annotations, detect mixed cell types, and accurately annotate rare cell populations across diverse species. [CASSIA: a multi-agent large language model for automated and interpretable cell annotation (Nature Communications 2025)](https://www.nature.com/articles/s41467-025-67084-x)",
+      "stars": 114
+    },
+    {
+      "name": "DeepSort",
+      "url": "https://github.com/ZJUFanLab/DeepSort",
+      "owner": "ZJUFanLab",
+      "repo": "DeepSort",
+      "category": "Cell type identification and classification",
+      "description": "A reference-free cell-type annotation tool for single-cell RNA-seq data using deep learning with a weighted graph neural network, which is learned based on the most comprehensive single-cell transcriptomics atlases involving 764,741 cells across 88 tissues of human and mouse. [bioRxiv](https://www.biorxiv.org/content/10.1101/2020.05.13.094953v1)",
       "stars": 113
     },
     {
@@ -973,6 +973,15 @@
       "stars": 112
     },
     {
+      "name": "HTSeq",
+      "url": "https://github.com/htseq/htseq",
+      "owner": "htseq",
+      "repo": "htseq",
+      "category": "RNA-seq",
+      "description": "A Python library to facilitate programmatic analysis of data from high-throughput sequencing (HTS) experiments. A popular component of `HTSeq` is `htseq-count`, a script to quantify gene expression in bulk and single-cell RNA-Seq and similar experiments.",
+      "stars": 111
+    },
+    {
       "name": "SCCAF",
       "url": "https://github.com/SCCAF/sccaf",
       "owner": "SCCAF",
@@ -980,15 +989,6 @@
       "category": "RNA-seq",
       "description": "",
       "stars": 111
-    },
-    {
-      "name": "HTSeq",
-      "url": "https://github.com/htseq/htseq",
-      "owner": "htseq",
-      "repo": "htseq",
-      "category": "RNA-seq",
-      "description": "A Python library to facilitate programmatic analysis of data from high-throughput sequencing (HTS) experiments. A popular component of `HTSeq` is `htseq-count`, a script to quantify gene expression in bulk and single-cell RNA-Seq and similar experiments.",
-      "stars": 110
     },
     {
       "name": "ZIFA",
@@ -1500,7 +1500,7 @@
       "owner": "yxwucq",
       "repo": "scExtract",
       "category": "Cell type identification and classification",
-      "description": "scExtract is a tool for automating annotation and integration of published single-cell RNA-seq datas. This tool uses LLMs agents to extract relevant information from scientific articles, process the data, and use annotations to guide multi-datasets integration.",
+      "description": "scExtract is a tool for automating annotation and integration of published single-cell RNA-seq data. This tool uses LLMs agents to extract relevant information from scientific articles, process the data, and use annotations to guide multi-datasets integration.",
       "stars": 47
     },
     {
@@ -2382,7 +2382,7 @@
       "owner": "kieranrcampbell",
       "repo": "phenopath",
       "category": "Pseudotime and trajectory inference",
-      "description": "Single-cell pseudotime with heterogeneous genetic and environmental backgrounds, including Bayesian significance testing of iteractions.",
+      "description": "Single-cell pseudotime with heterogeneous genetic and environmental backgrounds, including Bayesian significance testing of interactions.",
       "stars": 12
     },
     {
@@ -2562,7 +2562,7 @@
       "owner": "WALL-E-Lab",
       "repo": "Compocyte",
       "category": "Cell type identification and classification",
-      "description": "Compocyte is a composite classifier for modular hierarchical cell type annotation of single cell data. Using Compocyte you can build different hierarchical classifier architectures (local classifier per parent node, local classifer per node and local classifier per level) using all relevant models from pytorch, TensorFlow and keras. Local classifiers can be individually modified to account for alterations in classification taxonomies or selectively improve specific annotations in human-in-the-loop approaches.",
+      "description": "Compocyte is a composite classifier for modular hierarchical cell type annotation of single cell data. Using Compocyte you can build different hierarchical classifier architectures (local classifier per parent node, local classifier per node and local classifier per level) using all relevant models from pytorch, TensorFlow and keras. Local classifiers can be individually modified to account for alterations in classification taxonomies or selectively improve specific annotations in human-in-the-loop approaches.",
       "stars": 8
     },
     {
@@ -2671,6 +2671,15 @@
       "repo": "SEPA",
       "category": "Marker and differential gene expression identification",
       "description": "SEPA provides convenient functions for users to assign genes into different gene expression patterns such as constant, monotone increasing and increasing then decreasing. SEPA then performs GO enrichment analysis to analysis the functional roles of genes with same or similar patterns.",
+      "stars": 5
+    },
+    {
+      "name": "cellgemma-measured",
+      "url": "https://github.com/alex00010/cellgemma-measured",
+      "owner": "alex00010",
+      "repo": "cellgemma-measured",
+      "category": "Other applications",
+      "description": "CPU-only checks of what the outputs of Google's CellGemma single-cell model depend on (prompt format, decoder inputs, evaluation-data ceilings), with the stored runs and scripts. [Preprint](https://doi.org/10.5281/zenodo.24943842).",
       "stars": 5
     },
     {
@@ -2935,5 +2944,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-22 06:05:02 UTC"
+  "updated": "2026-12-23 05:29:58 UTC"
 }
