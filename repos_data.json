@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2648
+      "stars": 2649
     },
     {
       "name": "STAR",
@@ -205,7 +205,7 @@
       "repo": "scvelo",
       "category": "Pseudotime and trajectory inference",
       "description": "scVelo is a scalable toolkit for RNA velocity analysis in single cells. It generalizes the concept of RNA velocity by relaxing previously made assumptions with a dynamical model. It allows to identify putative driver genes, infer a latent time, estimate reaction rates of transcription, splicing and degradation, and detect competing kinetics.",
-      "stars": 518
+      "stars": 519
     },
     {
       "name": "dynamo",
@@ -565,7 +565,7 @@
       "repo": "SPOTlight",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 218
+      "stars": 219
     },
     {
       "name": "dittoSeq",
@@ -1114,7 +1114,7 @@
       "repo": "geosketch",
       "category": "Cell subsampling",
       "description": "Method to subsample massive scRNA-seq datasets while preserving rare cell states. Resulting \u201csketch\u201d accelerates clustering, visualization, and integration analyses. [Paper](https://doi.org/10.1016/j.cels.2019.05.003)",
-      "stars": 100
+      "stars": 101
     },
     {
       "name": "solo",
@@ -2584,6 +2584,15 @@
       "stars": 7
     },
     {
+      "name": "crc-singlecell-reference-mapping",
+      "url": "https://github.com/MMatinGerami/crc-singlecell-reference-mapping",
+      "owner": "MMatinGerami",
+      "repo": "crc-singlecell-reference-mapping",
+      "category": "Cell type identification and classification",
+      "description": "Cross-cohort cell-type annotation of colorectal cancer scRNA-seq with scVI, scANVI and scArches: `scmap annotate` maps a query cohort onto a 63k-cell reference, with abstention, a latent-distance novelty score and conformal prediction sets whose coverage is measured under cohort and hospital shift.",
+      "stars": 7
+    },
+    {
       "name": "TorchGW",
       "url": "https://github.com/chansigit/torchgw",
       "owner": "chansigit",
@@ -2644,15 +2653,6 @@
       "repo": "kbranches",
       "category": "Pseudotime and trajectory inference",
       "description": "The main idea behind the K-Branches method is to identify regions of interest (branching regions and tips) in differentiation trajectories of single cells. So far, K-Branches is intended to be used on the diffusion map representation of the data, so the user should either provide the data in diffusion map space or use the destiny package perform diffusion map dimensionality reduction.",
-      "stars": 6
-    },
-    {
-      "name": "crc-singlecell-reference-mapping",
-      "url": "https://github.com/MMatinGerami/crc-singlecell-reference-mapping",
-      "owner": "MMatinGerami",
-      "repo": "crc-singlecell-reference-mapping",
-      "category": "Cell type identification and classification",
-      "description": "Cross-cohort cell-type annotation of colorectal cancer scRNA-seq with scVI, scANVI and scArches: `scmap annotate` maps a query cohort onto a 63k-cell reference, with abstention, a latent-distance novelty score and conformal prediction sets whose coverage is measured under cohort and hospital shift.",
       "stars": 6
     },
     {
@@ -2944,5 +2944,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-24 05:33:02 UTC"
+  "updated": "2026-12-25 05:18:58 UTC"
 }
