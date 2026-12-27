@@ -7,7 +7,7 @@
       "repo": "seurat",
       "category": "RNA-seq",
       "description": "It contains easy-to-use implementations of commonly used analytical techniques, including the identification of highly variable genes, dimensionality reduction (PCA, ICA, t-SNE), standard unsupervised clustering algorithms (density clustering, hierarchical clustering, k-means), and the discovery of differentially expressed genes and markers.",
-      "stars": 2831
+      "stars": 2832
     },
     {
       "name": "Scanpy",
@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2649
+      "stars": 2650
     },
     {
       "name": "STAR",
@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2314
+      "stars": 2315
     },
     {
       "name": "scVI",
@@ -34,7 +34,7 @@
       "repo": "scVI",
       "category": "RNA-seq",
       "description": "scVI is a ready-to-use scalable framework for the probabilistic representation and analysis of gene expression in single cells (batch correction, visualization, clustering, and differential expression). [Deep generative modeling for single-cell transcriptomics](https://www.nature.com/articles/s41592-018-0229-2)",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "scANVI",
@@ -43,7 +43,7 @@
       "repo": "scVI",
       "category": "Cell type identification and classification",
       "description": "single-cell ANnotation using Variational Inference (scANVI) is a semi-supervised variant of scVI designed to leverage any available cell state annotations \u2014 for instance when only one data set in a cohort is annotated, or when only a few cells in a single data set can be labeled using marker genes. [Harmonization and Annotation of Single-cell Transcriptomics data with Deep Generative Models](https://www.biorxiv.org/content/biorxiv/early/2019/01/29/532895.full)",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "gimVI",
@@ -52,7 +52,7 @@
       "repo": "scVI",
       "category": "Multi-assay data integration",
       "description": "gimVI is a joint generative model for imputation of missing genes in spatial transcriptomics assay from unpaired scRNA-seq data. [A joint model of unpaired data from scRNA-seq and spatial transcriptomics for",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "MultiVI",
@@ -61,7 +61,7 @@
       "repo": "scvi-tools",
       "category": "Multi-assay data integration",
       "description": "MultiVI is a probabilistic framework that leverages deep neural networks to jointly analyze scRNA, scATAC and multiomic (scRNA + scATAC) data. [MultiVI: deep generative model for the integration of multi-modal data](https://www.biorxiv.org/content/10.1101/2021.08.20.457057v1)",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "TotalVI",
@@ -70,7 +70,7 @@
       "repo": "scVI",
       "category": "Multi-assay data integration",
       "description": "Total Variational Inference (totalVI) is a coupled generative model and inference procedure for CITE-seq data. TotalVI deals with modelisation of the background noise of protein measurements, harmonization of multiple CITE-seq experiments and imputation of missing proteins. [A Joint Model of RNA Expression and Surface Protein Abundance in Single Cells](https://www.biorxiv.org/content/biorxiv/early/2019/10/07/791947.full)",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "DestVI",
@@ -79,7 +79,7 @@
       "repo": "scvi-tools",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 1744
+      "stars": 1745
     },
     {
       "name": "scGPT",
@@ -88,7 +88,7 @@
       "repo": "scGPT",
       "category": "Single cell large model",
       "description": "",
-      "stars": 1693
+      "stars": 1694
     },
     {
       "name": "gget",
@@ -232,7 +232,7 @@
       "repo": "spacexr",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 500
+      "stars": 501
     },
     {
       "name": "CellPhoneDB",
@@ -259,7 +259,7 @@
       "repo": "cell2location",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 469
+      "stars": 470
     },
     {
       "name": "GEARS",
@@ -286,7 +286,7 @@
       "repo": "liger",
       "category": "Multi-assay data integration",
       "description": "LIGER (Linked Inference of Genomic Experimental Relationships) is a package for integrating and analyzing multiple single-cell datasets. [Single-Cell Multi-omic Integration Compares and Contrasts Features of Brain Cell Identity](https://www.cell.com/cell/fulltext/S0092-8674%2819%2930504-5)",
-      "stars": 433
+      "stars": 434
     },
     {
       "name": "RAPIDS-singlecell",
@@ -637,7 +637,7 @@
       "repo": "scrublet",
       "category": "Doublet Identification",
       "description": "Computational identification of cell doublets in single-cell transcriptomic data. [BioRxiv](https://www.biorxiv.org/content/early/2018/07/09/357368)",
-      "stars": 188
+      "stars": 187
     },
     {
       "name": "SCDE",
@@ -709,7 +709,7 @@
       "repo": "deepcpg",
       "category": "Epigenomics",
       "description": "DeepCpG is a deep neural network for predicting the methylation state of CpG dinucleotides in multiple cells. It allows to accurately impute incomplete DNA methylation profiles, to discover predictive sequence motifs, and to quantify the effect of sequence mutations.",
-      "stars": 154
+      "stars": 155
     },
     {
       "name": "EpiScanpy",
@@ -1006,7 +1006,7 @@
       "repo": "DeepSpot",
       "category": "Spatial transcriptomics",
       "description": "",
-      "stars": 109
+      "stars": 110
     },
     {
       "name": "SWNE",
@@ -1099,6 +1099,15 @@
       "stars": 102
     },
     {
+      "name": "geosketch",
+      "url": "https://github.com/brianhie/geosketch",
+      "owner": "brianhie",
+      "repo": "geosketch",
+      "category": "Cell subsampling",
+      "description": "Method to subsample massive scRNA-seq datasets while preserving rare cell states. Resulting \u201csketch\u201d accelerates clustering, visualization, and integration analyses. [Paper](https://doi.org/10.1016/j.cels.2019.05.003)",
+      "stars": 102
+    },
+    {
       "name": "scImpute",
       "url": "https://github.com/Vivianstats/scImpute",
       "owner": "Vivianstats",
@@ -1106,15 +1115,6 @@
       "category": "Feature (Gene) imputation",
       "description": "[scImpute: Accurate And Robust Imputation For Single Cell RNA-Seq Data](doi:10.1038/s41467-018-03405-7)",
       "stars": 102
-    },
-    {
-      "name": "geosketch",
-      "url": "https://github.com/brianhie/geosketch",
-      "owner": "brianhie",
-      "repo": "geosketch",
-      "category": "Cell subsampling",
-      "description": "Method to subsample massive scRNA-seq datasets while preserving rare cell states. Resulting \u201csketch\u201d accelerates clustering, visualization, and integration analyses. [Paper](https://doi.org/10.1016/j.cels.2019.05.003)",
-      "stars": 101
     },
     {
       "name": "solo",
@@ -1972,6 +1972,15 @@
       "stars": 25
     },
     {
+      "name": "spatialGE",
+      "url": "https://github.com/FridleyLab/spatialGE",
+      "owner": "FridleyLab",
+      "repo": "spatialGE",
+      "category": "Spatial transcriptomics",
+      "description": "",
+      "stars": 24
+    },
+    {
       "name": "cyclum",
       "url": "https://github.com/KChen-lab/cyclum",
       "owner": "KChen-lab",
@@ -2048,15 +2057,6 @@
       "url": "https://github.com/ratschlab/DeepSpot2Cell",
       "owner": "ratschlab",
       "repo": "DeepSpot2Cell",
-      "category": "Spatial transcriptomics",
-      "description": "",
-      "stars": 23
-    },
-    {
-      "name": "spatialGE",
-      "url": "https://github.com/FridleyLab/spatialGE",
-      "owner": "FridleyLab",
-      "repo": "spatialGE",
       "category": "Spatial transcriptomics",
       "description": "",
       "stars": 23
@@ -2485,6 +2485,15 @@
       "stars": 10
     },
     {
+      "name": "OpenOmicsBench",
+      "url": "https://github.com/vxxqv/openomicsbench",
+      "owner": "vxxqv",
+      "repo": "openomicsbench",
+      "category": "Other applications",
+      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
+      "stars": 10
+    },
+    {
       "name": "bonvoyage",
       "url": "https://github.com/yeolab/bonvoyage",
       "owner": "yeolab",
@@ -2527,15 +2536,6 @@
       "repo": "CelLink",
       "category": "Multi-assay data integration",
       "description": "Integrates single-cell multi-omics data with weak feature linkage and imbalanced cell populations via iterative optimal transport. Automatically identifies cells that cannot be aligned, and imputes transcriptomic profiles for spatial proteomics data (e.g. CODEX). [Paper](https://doi.org/10.1093/nar/gkaf1270)",
-      "stars": 9
-    },
-    {
-      "name": "OpenOmicsBench",
-      "url": "https://github.com/vxxqv/openomicsbench",
-      "owner": "vxxqv",
-      "repo": "openomicsbench",
-      "category": "Other applications",
-      "description": "A 90-cell synthetic single-cell benchmark with offline clustering scores (ARI, NMI, purity, and cell coverage).",
       "stars": 9
     },
     {
@@ -2944,5 +2944,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-26 05:17:11 UTC"
+  "updated": "2026-12-27 05:01:51 UTC"
 }
