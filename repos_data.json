@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2650
+      "stars": 2651
     },
     {
       "name": "STAR",
@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2315
+      "stars": 2316
     },
     {
       "name": "scVI",
@@ -106,7 +106,7 @@
       "repo": "CellChat",
       "category": "Cellular interactions/communication",
       "description": "It predicts major signaling inputs and outputs for cells and how those cells and signals coordinate for functions using network analysis and pattern recognition approaches. Through manifold learning and quantitative contrasts, CellChat classifies signaling pathways and delineates conserved and context-specific pathways across different datasets. [Paper](https://www.nature.com/articles/s41467-021-21246-9)",
-      "stars": 786
+      "stars": 785
     },
     {
       "name": "kallisto",
@@ -205,7 +205,7 @@
       "repo": "scvelo",
       "category": "Pseudotime and trajectory inference",
       "description": "scVelo is a scalable toolkit for RNA velocity analysis in single cells. It generalizes the concept of RNA velocity by relaxing previously made assumptions with a dynamical model. It allows to identify putative driver genes, infer a latent time, estimate reaction rates of transcription, splicing and degradation, and detect competing kinetics.",
-      "stars": 519
+      "stars": 520
     },
     {
       "name": "dynamo",
@@ -241,7 +241,7 @@
       "repo": "CellphoneDB",
       "category": "Cellular interactions/communication",
       "description": "Publicly available repository of curated receptors, ligands and their interactions in humam (subunit architecture is included for both ligands and receptors, representing heteromeric complexes accurately). [Paper](https://www.nature.com/articles/s41596-020-0292-x)",
-      "stars": 492
+      "stars": 493
     },
     {
       "name": "GLUE",
@@ -277,7 +277,7 @@
       "repo": "scFoundation",
       "category": "Single cell large model",
       "description": "",
-      "stars": 437
+      "stars": 436
     },
     {
       "name": "LIGER",
@@ -556,7 +556,7 @@
       "repo": "alevin-fry",
       "category": "RNA-seq",
       "description": "Rapid, accurate and memory-frugal preprocessing of single-cell and single-nucleus RNA-seq data.",
-      "stars": 220
+      "stars": 221
     },
     {
       "name": "SPOTlight",
@@ -1483,7 +1483,7 @@
       "repo": "NetworkInference.jl",
       "category": "RNA-seq",
       "description": "Fast implementation of single-cell network inference algorithms: <a href=\"https://www.sciencedirect.com/science/article/pii/S2405471217303861\">Gene Regulatory Network Inference from Single-Cell Data Using Multivariate Information Measures</a>",
-      "stars": 47
+      "stars": 48
     },
     {
       "name": "ACTIONet",
@@ -1531,15 +1531,6 @@
       "stars": 44
     },
     {
-      "name": "cb_sniffer",
-      "url": "https://github.com/sridnona/cb_sniffer",
-      "owner": "sridnona",
-      "repo": "cb_sniffer",
-      "category": "Variant calling",
-      "description": "Mutation barcode caller, calls mutant and ref barcodes from 10x single cell data.",
-      "stars": 44
-    },
-    {
       "name": "PASTE2",
       "url": "https://github.com/raphael-group/paste2",
       "owner": "raphael-group",
@@ -1555,6 +1546,15 @@
       "repo": "TSCAN",
       "category": "Pseudotime and trajectory inference",
       "description": "Pseudo-time reconstruction and evaluation in single-cell RNA-seq analysis.",
+      "stars": 43
+    },
+    {
+      "name": "cb_sniffer",
+      "url": "https://github.com/sridnona/cb_sniffer",
+      "owner": "sridnona",
+      "repo": "cb_sniffer",
+      "category": "Variant calling",
+      "description": "Mutation barcode caller, calls mutant and ref barcodes from 10x single cell data.",
       "stars": 43
     },
     {
@@ -2944,5 +2944,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-27 05:01:51 UTC"
+  "updated": "2026-12-28 05:34:45 UTC"
 }
