@@ -16,7 +16,7 @@
       "repo": "scanpy",
       "category": "RNA-seq",
       "description": "Scanpy provides computationally efficient tools that scale up to very large data sets and enables simple integration of advanced machine learning algorithms.",
-      "stars": 2653
+      "stars": 2654
     },
     {
       "name": "STAR",
@@ -25,7 +25,7 @@
       "repo": "STAR",
       "category": "RNA-seq",
       "description": "Splice-aware aligner for RNA-seq data, capable of mapping reads to a reference genome with high accuracy and speed.",
-      "stars": 2322
+      "stars": 2323
     },
     {
       "name": "scVI",
@@ -124,7 +124,16 @@
       "repo": "GSEApy",
       "category": "RNA-seq",
       "description": "GSEApy: Gene Set Enrichment Analysis in Python. GSEApy is a Python/Rust implementation for GSEA and wrapper for Enrichr. GSEApy can be used for RNA-seq, ChIP-seq, Microarray data. It can be used for convenient GO enrichment and to produce publication quality figures in python.",
-      "stars": 725
+      "stars": 724
+    },
+    {
+      "name": "inferCNV",
+      "url": "https://github.com/broadinstitute/inferCNV",
+      "owner": "broadinstitute",
+      "repo": "inferCNV",
+      "category": "Copy number analysis",
+      "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
+      "stars": 695
     },
     {
       "name": "NicheNet",
@@ -136,22 +145,13 @@
       "stars": 695
     },
     {
-      "name": "inferCNV",
-      "url": "https://github.com/broadinstitute/inferCNV",
-      "owner": "broadinstitute",
-      "repo": "inferCNV",
-      "category": "Copy number analysis",
-      "description": "Part of the TrinityCTAT (Trinity Cancer Transcriptome Analysis Toolkit). Provides tools for copy-number inference from single-cell RNA-seq data.",
-      "stars": 694
-    },
-    {
       "name": "SCP",
       "url": "https://github.com/zhanghao-njmu/SCP",
       "owner": "zhanghao-njmu",
       "repo": "SCP",
       "category": "RNA-seq",
       "description": "SCP(Single Cell Pipeline) is an R package that provides a comprehensive set of tools for single cell data processing and downstream analysis.",
-      "stars": 687
+      "stars": 686
     },
     {
       "name": "mLLMCelltype",
@@ -358,7 +358,7 @@
       "repo": "Palantir",
       "category": "Pseudotime and trajectory inference",
       "description": "[Characterization of cell fate probabilities in single-cell data with Palantir](https://www.nature.com/articles/s41587-019-0068-4)",
-      "stars": 348
+      "stars": 349
     },
     {
       "name": "soupX",
@@ -421,7 +421,7 @@
       "repo": "zUMIs",
       "category": "RNA-seq",
       "description": "[zUMIs: A fast and flexible pipeline to process RNA-seq data with UMIs.](https://www.biorxiv.org/content/early/2017/10/18/153940)",
-      "stars": 300
+      "stars": 301
     },
     {
       "name": "Sopa",
@@ -538,7 +538,7 @@
       "repo": "SComatic",
       "category": "Variant calling",
       "description": "",
-      "stars": 229
+      "stars": 228
     },
     {
       "name": "torchdr",
@@ -1054,15 +1054,6 @@
       "stars": 105
     },
     {
-      "name": "HoneyBADGER",
-      "url": "https://github.com/JEFworks/HoneyBADGER",
-      "owner": "JEFworks",
-      "repo": "HoneyBADGER",
-      "category": "Copy number analysis",
-      "description": "HoneyBADGER identifies and infers the presence of CNV and LOH events in single cells and reconstructs subclonal architecture using allele and expression information from single-cell RNA-sequencing data.",
-      "stars": 104
-    },
-    {
       "name": "bustools",
       "url": "https://github.com/BUStools/bustools",
       "owner": "BUStools",
@@ -1078,6 +1069,15 @@
       "repo": "altanalyze",
       "category": "RNA-seq",
       "description": "Iterative Clustering and Guide-gene Selection (Olsson et al. Nature 2016). Identify discrete, transitional and mixed-lineage states from diverse single-cell transcriptomics platforms. Integrated FASTQ pseudoalignment /quantification (Kallisto), differential expression, cell-type prediction and optional cell cycle exclusion analyses. Specialized methods for processing BAM and 10X Genomics spares matrix files. Associated single-cell splicing PSI methods (MultIPath-PSI). Apart of the AltAnalyze toolkit along with accompanying visualization methods (e.g., heatmap, t-SNE, SashimiPlots, network graphs). Easy-to-use graphical user and commandline interfaces.",
+      "stars": 103
+    },
+    {
+      "name": "HoneyBADGER",
+      "url": "https://github.com/JEFworks/HoneyBADGER",
+      "owner": "JEFworks",
+      "repo": "HoneyBADGER",
+      "category": "Copy number analysis",
+      "description": "HoneyBADGER identifies and infers the presence of CNV and LOH events in single cells and reconstructs subclonal architecture using allele and expression information from single-cell RNA-sequencing data.",
       "stars": 103
     },
     {
@@ -1195,7 +1195,7 @@
       "repo": "autozyme",
       "category": "Other applications",
       "description": "Autonomous multi-agent framework that speeds up single-cell software (e.g. Scanpy, Seurat) and other scientific code on CPUs while preserving the original results.",
-      "stars": 83
+      "stars": 84
     },
     {
       "name": "SCope",
@@ -1504,6 +1504,15 @@
       "stars": 47
     },
     {
+      "name": "bixverse",
+      "url": "https://github.com/GregorLueg/bixverse",
+      "owner": "GregorLueg",
+      "repo": "bixverse",
+      "category": "RNA-seq",
+      "description": "Rust-accelerated R package with a streaming single cell engine. Counts stay on disk and are processed in chunks, so a million cell data set goes from raw counts to clusters in minutes on a laptop. Methods cover preprocessing (QC, doublet detection, ambient RNA removal), batch correction and reference mapping (Harmony, fastMNN, BBKNN, Symphony), gene set scoring (AUCell, VISION) and gene modules and regulons (hotspot, SCENIC, NMF, LDA).",
+      "stars": 45
+    },
+    {
       "name": "CHETAH",
       "url": "https://github.com/jdekanter/CHETAH",
       "owner": "jdekanter",
@@ -1519,15 +1528,6 @@
       "repo": "annsql",
       "category": "RNA-seq",
       "description": "The AnnSQL package enables SQL based queries on AnnData objects using the DuckDB in-process database engine.",
-      "stars": 44
-    },
-    {
-      "name": "bixverse",
-      "url": "https://github.com/GregorLueg/bixverse",
-      "owner": "GregorLueg",
-      "repo": "bixverse",
-      "category": "RNA-seq",
-      "description": "Rust-accelerated R package with a streaming single cell engine. Counts stay on disk and are processed in chunks, so a million cell data set goes from raw counts to clusters in minutes on a laptop. Methods cover preprocessing (QC, doublet detection, ambient RNA removal), batch correction and reference mapping (Harmony, fastMNN, BBKNN, Symphony), gene set scoring (AUCell, VISION) and gene modules and regulons (hotspot, SCENIC, NMF, LDA).",
       "stars": 44
     },
     {
@@ -1819,6 +1819,15 @@
       "stars": 30
     },
     {
+      "name": "RustScenic",
+      "url": "https://github.com/Ekin-Kahraman/rustscenic",
+      "owner": "Ekin-Kahraman",
+      "repo": "rustscenic",
+      "category": "Gene regulatory network identification",
+      "description": "Gene regulatory network inference, motif enrichment and regulon activity scoring for single-cell RNA-seq and multiome data.",
+      "stars": 29
+    },
+    {
       "name": "SCICoNE",
       "url": "https://github.com/cbg-ethz/SCICoNE",
       "owner": "cbg-ethz",
@@ -1843,15 +1852,6 @@
       "repo": "scSVA",
       "category": "RNA-seq",
       "description": "An R package for interactive two- and three-dimensional visualization and exploration of massive single-cell omics data (2-10^9 cells). scSVA supports interactive analytics in a cloud with containerized tools. It contains optimized implementation of diffusion maps and multi-threaded 3D force-directed layout (ForceAtlas2).",
-      "stars": 28
-    },
-    {
-      "name": "RustScenic",
-      "url": "https://github.com/Ekin-Kahraman/rustscenic",
-      "owner": "Ekin-Kahraman",
-      "repo": "rustscenic",
-      "category": "Gene regulatory network identification",
-      "description": "Gene regulatory network inference, motif enrichment and regulon activity scoring for single-cell RNA-seq and multiome data.",
       "stars": 28
     },
     {
@@ -2944,5 +2944,5 @@
       "stars": 0
     }
   ],
-  "updated": "2026-12-30 05:42:00 UTC"
+  "updated": "2026-12-31 05:43:27 UTC"
 }
